@@ -1,0 +1,63 @@
+self-check: recursion == brute-force intersection for n <= 5 on random K over F_2;
+            Groebner verdicts consistent with the dimension recursion
+F_2 census: 3309747 four-dimensional subspaces of F_2^9 (expected 3309747)
+  finite                               D = [3, 4]: 1767360
+  finite                               D = [3, 4, 1]: 676368
+  finite                               D = [3, 4, 2]: 103992
+  finite                               D = [3, 4, 2, 1]: 32424
+  finite                               D = [3, 4, 3]: 168
+  finite                               D = [3, 4, 3, 1]: 16296
+  finite                               D = [3, 4, 3, 2, 1]: 2352
+  finite                               D = [3, 4, 4, 3, 1]: 504
+  infinite: Iyudu-Shkarin tail         D = [3, 4, 2, 2, 2, 2, 2, 2]: 24192
+  infinite: Iyudu-Shkarin tail         D = [3, 4, 3, 2, 2, 2, 2, 2]: 6384
+  infinite: Iyudu-Shkarin tail         D = [3, 4, 3, 3, 3, 3, 3, 3]: 1344
+  infinite: finite Groebner basis, cycle D = [3, 4, 4, 4, 4, 4, 4, 4]: 1120
+  infinite: product cycle over F_2     D = [3, 4, 1]: 363552
+  infinite: product cycle over F_2     D = [3, 4, 2]: 205296
+  infinite: product cycle over F_2     D = [3, 4, 3]: 78876
+  infinite: product cycle over F_2     D = [3, 4, 4]: 24780
+  infinite: product cycle over F_2     D = [3, 4, 5]: 3948
+  infinite: product cycle over F_2     D = [3, 4, 6]: 742
+  infinite: product cycle over F_2     D = [3, 4, 7]: 42
+  infinite: product cycle over F_2     D = [3, 4, 8]: 7
+undecided (alive at cap): 0
+finite Hilbert series over F_2 (D_1, D_2, ...): [[3, 4], [3, 4, 1], [3, 4, 2], [3, 4, 2, 1], [3, 4, 3], [3, 4, 3, 1], [3, 4, 3, 2, 1], [3, 4, 4, 3, 1]]
+max top degree among finite algebras over F_2: 5
+F_2 census: 6 classes of nonzero singular matrices N (other than a (x) a); 582930 subspaces K containing a representative N enumerated
+    (families overlap and are not orbit representatives: counts below are with repetition)
+    D_3 <= 3 (covered by Theorem A): 573558;  D_3 >= 4: 9372, of which
+      finite                                   D = [3, 4, 4, 3, 1]: 112
+      infinite: finite Groebner basis, cycle   D = [3, 4, 4, 4, 4, 4, 4, 4]: 417
+      infinite: product cycle over F_2         D = [3, 4, 4]: 7295
+      infinite: product cycle over F_2         D = [3, 4, 5]: 1284
+      infinite: product cycle over F_2         D = [3, 4, 6]: 242
+      infinite: product cycle over F_2         D = [3, 4, 7]: 18
+      infinite: product cycle over F_2         D = [3, 4, 8]: 4
+    undecided: 0;  finite Hilbert series with D_3 >= 4 over F_2: [[3, 4, 4, 3, 1]]
+F_3 census: 8 classes of nonzero singular matrices N (other than a (x) a); 200762240 subspaces K containing a representative N enumerated
+    (families overlap and are not orbit representatives: counts below are with repetition)
+    D_3 <= 3 (covered by Theorem A): 200659310;  D_3 >= 4: 102930, of which
+      finite                                   D = [3, 4, 4, 3, 1]: 1178
+      infinite: finite Groebner basis, cycle   D = [3, 4, 4, 4, 4, 4, 4, 4]: 5381
+      infinite: product cycle over F_3         D = [3, 4, 4]: 86806
+      infinite: product cycle over F_3         D = [3, 4, 5]: 8790
+      infinite: product cycle over F_3         D = [3, 4, 6]: 743
+      infinite: product cycle over F_3         D = [3, 4, 7]: 26
+      infinite: product cycle over F_3         D = [3, 4, 8]: 6
+    undecided: 0;  finite Hilbert series with D_3 >= 4 over F_3: [[3, 4, 4, 3, 1]]
+    => over F_3: every finite algebra has A_6 = 0: True
+exact Hilbert series over Q (D_1, D_2, ..., first 0):
+    INT_EXAMPLES[5] of qutrit_long_paths.py: [3, 4, 3, 2, 1, 0]
+    0/1 lift of the F_2 subspace (2, 4, 9, 208): over F_2 [3, 4, 4, 3, 1, 0], over Q [3, 4, 4, 3, 1, 0]
+    0/1 lift of the F_2 subspace (2, 9, 208, 224): over F_2 [3, 4, 4, 3, 1, 0], over Q [3, 4, 3, 2, 1, 0]
+search over Q (mod P): hill climbing (lexicographic score; seeds: sparse / F_2 lifts / product paths)
+    1440000 algebras evaluated; top degrees reached: {4: 108, 5: 852}
+    best: top degree 5, (D_top, D_top-1, ...) = (1, 3, 4, 4, 3)
+    K rows = [[0, 0, 0, 1, 1, 0, -2, -2, 0], [-2, -2, 0, -1, -1, 0, 0, 0, 0], [0, 0, 0, 0, 0, 2, 0, 0, 2], [0, 1, 1, 0, 1, 1, 0, 0, 0]]
+    exact over Q: D = [3, 4, 4, 3, 1, 0]
+search over Q (mod P): extensions S + <c (x) p> of H_5-type S
+    922560 algebras evaluated; top degrees reached: {'infinite or rank < 4': 68174, 4: 778806, 5: 75580}
+    best: top degree 5, (D_top, D_top-1, ...) = (1, 3, 4, 4, 3)
+    K rows = [[1, 0, 0, 1, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, -2, 0], [0, 0, 1, 0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, 0, 1, -2, -2]]
+    exact over Q: D = [3, 4, 4, 3, 1, 0]

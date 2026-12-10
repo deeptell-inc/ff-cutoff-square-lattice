@@ -1,0 +1,128 @@
+## G (proposed). A pair with both chains frustration-free at every length and lattice lifetime 16
+Prime p = 17. Forms are 3x3 matrices M with value a^T M b on a (x) b; coordinates (x, y, z) = (0, 1, 2);
+l = the line z = 0.
+    K_y^perp = span{ z (x) z }                     (vertical neighbours must not both have z != 0)
+    K_x^perp = span{ W2, W3 },   W2 = [[t1, t2, 5], [t3, 13, 14], [9, 3, 0]],   W3 = [[t4, t5, 3], [t6, 12, 7], [t7, 1, 0]]
+with unknowns theta = (t1, ..., t7, s). (dim K_x = 7, dim K_y = 8.)
+Orbit. A ray x at which x^T W2, x^T W3 are independent has the unique horizontal successor
+x' = (x^T W2) x (x^T W3) (cross product). Start at position 0 with b_0 = (1, s, 0) and apply the steps
+"f C Z f C f f C f C Z f C f f C" to get positions 1..16:
+  f : next ray = cross product, no equation;
+  C : equation r2[0]*r3[1] - r2[1]*r3[0] = 0 where r2 = x^T W2, r3 = x^T W3; next ray (-r2[1], r2[0], 0)
+      (use r3 instead of r2 if r2[0] = r2[1] = 0 mod p);
+  Z : next ray = cross product, equation: its z-coordinate = 0; the next ray is taken with z-coordinate exactly 0.
+8 equations F(theta) = 0 in 8 unknowns. Positions after 16 up to 17: plain successors (cross products).
+Positions -1 down to -2: predecessors, where the predecessor of b is (W2 b) x (W3 b).
+Root mod 17: theta_0 = (15, 1, 7, 5, 14, 16, 14, 12).
+Claims:
+1. [exact] F(theta_0) = 0 mod 17 and the Jacobian is nonsingular mod 17 (determinant 5). Hence (Hensel) a root
+   theta* in Z_17^8, algebraic: the example lives over a number field.
+2. [exact] z (x) z lies in K_x (the zz-entries of W2, W3 are 0) and x (x) x lies in K_y: both chains have a uniform
+   product zero-energy state at every length.
+3. [exact] The 20 rays at positions -2..17 are nonzero and pairwise non-proportional mod 17; exactly those at
+   positions 0, 2, 3, 5, 8, 10, 11, 13, 16 lie on l (identically, for theta*). Rays mod 17, in order:
+   [[11, 15, 13], [13, 11, 6], [1, 12, 0], [10, 2, 13], [10, 9, 0], [4, 4, 0], [14, 8, 11], [2, 8, 0], [12, 12, 14], [2, 9, 12], [15, 14, 0], [6, 7, 2], [16, 4, 0], [0, 15, 0], [15, 3, 14], [6, 15, 0], [4, 15, 15], [7, 2, 9], [8, 13, 0], [10, 4, 4]]
+   Row A = positions -2..13, row B = positions 2..17 (16 rays each). In every column the two rays are not
+   both off l. Hence rows A, B, A, B, ... give a product zero-energy state on 16 columns and any number of rows:
+   16 x 16 is FF.
+4. [exact: kernel 0 mod 17, W2 and W3 independent mod 17] The lattice with 17 columns and 2 rows has zero kernel.
+   Kernel dimensions of the 2-row strip with 1..17 columns: [8, 32, 72, 96, 72, 52, 32, 20, 16, 14, 12, 10, 8, 6, 4, 2, 0]
+   (three code paths agree: column super-sites, the mirrored strip, and the direct 36 x 64 two-column constraints
+   with z2_family.tower). Therefore 17 x 17 is not FF, and the obstruction is visible on the 2-row strip.
+5. Conclusion: both chains FF at every length, FF at 16 x 16, not FF at 17 x 17:  T = 16.
+   Lx x Ly (Lx columns) is FF iff Lx <= 16 or Ly = 1.
+6. [exact] Hypotheses (H1), (H2) of Theorem 1 (qutrit_2d_round3.md) hold for this pair: Q|l != 0 and gcd(P, Q) = 1 mod 17.
+
+=== hypotheses (H1), (H2) of Theorem 1 for the T = 14 pair of round 2 (mod 11) ===
+    P = -4*x*y - x*z + 5*y**2 + 5*z**2 
+    Q = 4*x**2 + x*y + 3*x*z - 3*y**2 - y*z - 4*z**2 
+    Q|l != 0 and gcd(P, Q) = 1 mod 11  [exact]
+
+=== on/off patterns allowed by Theorem 1 (rows = two windows of one orbit, shift s) ===
+width 19: 0 minimal patterns   (none, as Theorem 1 says for L >= 19)
+width 18: 1 minimal patterns
+    shift 4, on positions (1, 4, 6, 7, 9, 12, 14, 15, 17, 20), gaps (3, 2, 1, 2, 3, 2, 1, 2, 3)
+width 17: 4 minimal patterns
+    shift 4, on positions (0, 3, 5, 6, 8, 11, 13, 14, 16, 19), gaps (3, 2, 1, 2, 3, 2, 1, 2, 3)
+    shift 4, on positions (1, 4, 6, 7, 9, 12, 14, 15, 17, 20), gaps (3, 2, 1, 2, 3, 2, 1, 2, 3)
+    shift 7, on positions (0, 2, 5, 8, 10, 11, 13, 14, 16, 19, 22), gaps (2, 3, 3, 2, 1, 2, 1, 2, 3, 3)
+    shift 7, on positions (1, 4, 7, 9, 10, 12, 13, 15, 18, 21, 23), gaps (3, 3, 2, 1, 2, 1, 2, 3, 3, 2)
+width 16: 7 minimal patterns
+    shift 4, on positions (0, 3, 5, 6, 8, 11, 13, 14, 16, 19), gaps (3, 2, 1, 2, 3, 2, 1, 2, 3)
+    shift 4, on positions (1, 4, 6, 7, 9, 12, 14, 15, 17), gaps (3, 2, 1, 2, 3, 2, 1, 2)
+    shift 4, on positions (2, 4, 5, 7, 10, 12, 13, 15, 18), gaps (2, 1, 2, 3, 2, 1, 2, 3)
+    shift 7, on positions (0, 2, 5, 8, 10, 11, 13, 14, 16, 19, 22), gaps (2, 3, 3, 2, 1, 2, 1, 2, 3, 3)
+    shift 7, on positions (0, 3, 5, 8, 9, 11, 13, 14, 17, 19, 22), gaps (3, 2, 3, 1, 2, 2, 1, 3, 2, 3)
+    shift 7, on positions (0, 3, 6, 8, 9, 11, 12, 14, 17, 20, 22), gaps (3, 3, 2, 1, 2, 1, 2, 3, 3, 2)
+    shift 7, on positions (1, 4, 7, 9, 10, 12, 13, 15, 18, 21), gaps (3, 3, 2, 1, 2, 1, 2, 3, 3)
+width 15: 11 minimal patterns
+    shift 4, on positions (0, 3, 5, 6, 8, 11, 13, 14, 16), gaps (3, 2, 1, 2, 3, 2, 1, 2)
+    shift 4, on positions (1, 3, 4, 6, 9, 11, 12, 14, 17), gaps (2, 1, 2, 3, 2, 1, 2, 3)
+    shift 4, on positions (1, 4, 6, 7, 9, 11, 12, 14, 17), gaps (3, 2, 1, 2, 2, 1, 2, 3)
+    shift 4, on positions (1, 4, 6, 7, 9, 12, 14, 15, 17), gaps (3, 2, 1, 2, 3, 2, 1, 2)
+    shift 4, on positions (2, 4, 5, 7, 10, 12, 13, 15, 18), gaps (2, 1, 2, 3, 2, 1, 2, 3)
+    shift 7, on positions (0, 2, 5, 8, 10, 11, 13, 14, 16, 19), gaps (2, 3, 3, 2, 1, 2, 1, 2, 3)
+    shift 7, on positions (0, 3, 5, 8, 9, 11, 13, 14, 17, 19), gaps (3, 2, 3, 1, 2, 2, 1, 3, 2)
+    shift 7, on positions (0, 3, 6, 8, 9, 11, 12, 14, 17, 20), gaps (3, 3, 2, 1, 2, 1, 2, 3, 3)
+    shift 7, on positions (1, 4, 7, 9, 10, 12, 13, 15, 18, 21), gaps (3, 3, 2, 1, 2, 1, 2, 3, 3)
+    shift 7, on positions (2, 4, 7, 8, 10, 12, 13, 16, 18, 21), gaps (2, 3, 1, 2, 2, 1, 3, 2, 3)
+    shift 7, on positions (2, 5, 7, 8, 10, 11, 13, 16, 19, 21), gaps (3, 2, 1, 2, 1, 2, 3, 3, 2)
+
+=== log (every item here is EVIDENCE unless marked [proved]; kernel dimensions are modulo the stated prime) ===
+0. [proved, qutrit_2d_round3.md] Theorem 1: under (H1), (H2), a two-row product zero-energy strip whose rows have
+   pairwise distinct rays has width <= 18 (<= 12 if the rows share no ray).  Proposition 4: a square in each
+   direction (z (x) z vertical and w (x) w horizontal, plus one more form anywhere) always gives T = infinity.
+   The theorem bounds product witnesses, not T itself.
+1. CORRECTION of round 2, log item E.  "The width-16 pattern only has period-8 roots" is withdrawn: it described
+   the scans at p = 11 and p = 13 only.  What was observed (no cause is claimed):
+     - no admissible width-16 root at p = 11 or p = 13 (round 2);
+     - a non-degenerate width-16 root exists at p = 17 (EX16);
+     - at EX16 the 8 x 8 Jacobian is singular when the seventh unknown is W2[1][1] (the choice used in round 2)
+       or W3[1][1], and nonsingular for the other 8 choices of the seventh entry;
+     - 8-on core pattern, unknowns = 6 entries + s (random fixed entries, "find"):
+       p = 11: 1583 systems, 224 non-degenerate roots; return gap after position 13 within 6 steps: 6 (82 roots),
+               none (111), orbit hits a base point (31); never 3.  Same picture before position 0 (6: 76 roots).
+       p = 13: 4 systems with 7 unknowns (round 2) and 6 systems with 8 unknowns (this round, each = 13 slices):
+               no non-degenerate root at all.
+       p = 17: 19 systems (seeds 0..18), 10 non-degenerate roots, ONE with gap 3 after position 13 = EX16 (seed 10).
+       p = 19: 11 systems (seeds 0..10), 3 non-degenerate roots, none with gap 3.
+2. Lattice lifetime of the 13 non-degenerate roots of the first scans (10 at p = 17, seeds 0..18; 3 at p = 19, seeds
+   0..10): two-row strip computed for each.  12 roots: product cover width 14 (shift 4), strip dims 8, 32, 72, 96, 72, 48, 24, 14, 12, 10, 8, 6, 4, 2, 0,
+   kernel 0 at 15 columns: T = 14.  1 root (EX16): cover width 16, kernel 0 at 17 columns: T = 16.  In every case
+   the obstruction is visible on the 2-row strip.  (Only EX16 has the full certificate above; the other twelve
+   are single-run numbers: Jacobian nonzero, strip by one code path.)
+   Of the 13 further gap-3 roots of item 5, 7 were strip-tested in a 125 s box (3 with the gap after, 4 with the
+   gap before): each has product cover width 16 and kernel 0 at 17 columns on the 2-row strip, i.e. T = 16; the
+   other 6 were not computed.  The 224 core roots at p = 11, the remaining 79 at p = 17 (item 5) and the
+   width-15 core roots of item 3 were not strip-tested.
+3. Width 15 with the pattern 3,2,1,2,2,1,2,3: its 7-on core (gaps 2,1,2,2,1,2) has many roots (p = 13: 215 in 32
+   systems); return gap 3 occurs after the core in 3 and before it in 8 of them (not cross-tabulated).  Not
+   pursued: a width-15 witness is obtained by restricting the T = 16 witness; no pair with T = 15 exactly was sought.
+4. Other row arrangements.  By Theorem 1 every product witness contains a two-row strip, so three or more
+   distinct rows cannot be wider than the best two-row strip; two different orbits give at most 12 [proved].
+   The enumeration above (a computation, for an injective orbit; not part of the proof) lists all minimal
+   one-orbit patterns of width 15..18 (shifts 4 and 7 only).
+5. Width 18 (the only pattern is 3 + core + 3) and more width-16 roots: core-and-filter at p = 17, seeds 100..323
+   (224 systems, 6 workers, 2409 s): 92 non-degenerate core roots; return gap after position 13: 3 (6 roots),
+   4 (3), 5 (10), 6 (1), none within 6 (72); before position 0: 3 (7 roots), 4 (4), 5 (3), 6 (2), none (76).
+   Both kinds of gap-3 root are width-16 patterns (gaps 2,1,2,3,2,1,2,3 and its mirror image): 13 further
+   width-16 candidates, none carried through the full certificate (see item 2).  No root has gap 3 at both ends, so no width-18 candidate.
+   With these frequencies about 0.5 such roots were expected in 92, so this is NOT evidence against width 18.
+   Width 17 has no pattern of its own with 10 on rays other than windows of the 18-pattern (shift 4); the
+   shift-7 patterns need 11 on rays and were not searched.  T = 17 and T = 18 are open.
+6. Floating-point Newton probe over C for the 18-pattern (evidence only, not a certificate):
+   uninformative.  Random fixed real entries, random complex starts: every converged run lands on a degenerate
+   solution (coinciding rays): 139 of 139 for the 14-pattern, 59 of 59 for the 16-pattern, 83 of 83 for the
+   18-pattern.  Since the 14- and 16-patterns do have non-degenerate solutions (EX14, EX16), the probe cannot
+   see them and says nothing about 18.
+   "find 17 10 11 60" reproduces the core root of EX16 (seed 10: 4 non-degenerate roots, one with gap 3 after).
+7. Part B, rank (1,2): K_x^perp = {W}, K_y^perp = {z (x) z, V} with random integer W, V (entries in [-3, 3]), kernel
+   dimensions modulo 4194329 (upper bounds for the true dimensions): 3 instances, all with 32 at 2 x 2 and 406 at
+   3 x 3; 4 x 4 was not computed (the super-site recursion needs matrices of about 11,000 x 18,000).  So no zero
+   kernel was seen up to 3 x 3 and T is unknown for these pairs.  No product mechanism for a long finite
+   lifetime was found for this splitting; it is unresolved.
+8. Process: scans of at most 6 workers, time-boxed; exceptions: two 6-worker scans overlapped once for about a
+   minute, and one probe (4 x 4 for item 7) had no time box and was stopped by hand.  Counts are single runs.
+
+
+ALL CHECKS PASSED

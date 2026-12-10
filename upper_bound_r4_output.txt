@@ -1,0 +1,182 @@
+self-check: helpers; bitmask recursion == numpy recursion mod 2 on 3000 random five-dimensional K;
+            P0 A P1^T = 0 and P1 B P2^T = 0 (A, B invertible diagonal, ranks 3) imply P2 = g P0 (B^-1 A)
+F_2 census, dim K = 5 (4 relations): 3309747 subspaces (expected 3309747)
+  finite                                                     [3, 5, 3]: 1136688
+  finite                                                     [3, 5, 3, 1]: 78624
+  finite                                                     [3, 5, 3, 2, 1]: 4032
+  finite                                                     [3, 5, 4]: 310128
+  finite                                                     [3, 5, 4, 1]: 145320
+  finite                                                     [3, 5, 4, 2]: 24192
+  finite                                                     [3, 5, 4, 2, 1]: 18648
+  finite                                                     [3, 5, 4, 3, 1]: 336
+  finite                                                     [3, 5, 4, 3, 2, 1]: 2352
+  finite                                                     [3, 5, 5]: 8736
+  finite                                                     [3, 5, 5, 1]: 17976
+  finite                                                     [3, 5, 5, 2]: 29232
+  finite                                                     [3, 5, 5, 2, 1]: 4536
+  finite                                                     [3, 5, 5, 3]: 336
+  finite                                                     [3, 5, 5, 3, 1]: 16800
+  finite                                                     [3, 5, 5, 3, 2, 1]: 1680
+  finite                                                     [3, 5, 5, 4, 2]: 5376
+  finite                                                     [3, 5, 5, 4, 2, 1]: 336
+  finite                                                     [3, 5, 6, 4]: 504
+  finite                                                     [3, 5, 6, 4, 1]: 4872
+  finite                                                     [3, 5, 6, 5, 3, 1]: 840
+  finite                                                     [3, 5, 6, 6, 5, 3, 1]: 336
+  finite: longest F_2 product state (sites)                  [1]: 81816
+  finite: longest F_2 product state (sites)                  [2]: 909720
+  finite: longest F_2 product state (sites)                  [3]: 601608
+  finite: longest F_2 product state (sites)                  [4]: 177576
+  finite: longest F_2 product state (sites)                  [5]: 36792
+  finite: longest F_2 product state (sites)                  [6]: 4368
+  infinite: Iyudu-Shkarin tail                               [3, 5, 3, 2, 2, 2, 2, 2]: 29904
+  infinite: Iyudu-Shkarin tail                               [3, 5, 3, 3, 3, 3, 3, 3]: 3360
+  infinite: Iyudu-Shkarin tail                               [3, 5, 4, 2, 2, 2, 2, 2]: 45528
+  infinite: Iyudu-Shkarin tail                               [3, 5, 4, 3, 2, 2, 2, 2]: 3528
+  infinite: Iyudu-Shkarin tail                               [3, 5, 4, 3, 3, 3, 3, 3]: 4704
+  infinite: Iyudu-Shkarin tail                               [3, 5, 5, 2, 2, 2, 2, 2]: 3696
+  infinite: Iyudu-Shkarin tail                               [3, 5, 5, 3, 2, 2, 2, 2]: 5880
+  infinite: Iyudu-Shkarin tail                               [3, 5, 5, 3, 3, 3, 3, 3]: 1680
+  infinite: Iyudu-Shkarin tail                               [3, 5, 5, 4, 3, 2, 2, 2]: 336
+  infinite: Iyudu-Shkarin tail                               [3, 5, 5, 4, 3, 3, 3, 3]: 336
+  infinite: Iyudu-Shkarin tail                               [3, 5, 6, 5, 3, 2, 2, 2]: 1176
+  infinite: finite Groebner basis, cycle                     [3, 5, 4, 4, 4, 4, 4, 4]: 8064
+  infinite: finite Groebner basis, cycle                     [3, 5, 5, 4, 4, 4, 4, 4]: 10248
+  infinite: finite Groebner basis, cycle                     [3, 5, 5, 5, 5, 5, 5, 5]: 672
+  infinite: finite Groebner basis, cycle                     [3, 5, 6, 5, 4, 4, 4, 4]: 2184
+  infinite: finite Groebner basis, cycle                     [3, 5, 6, 6, 5, 4, 4, 4]: 168
+  infinite: finite Groebner basis, cycle                     [3, 5, 6, 6, 6, 6, 6, 6]: 3192
+  infinite: finite Groebner basis, cycle                     [3, 5, 7, 9, 11, 13, 15, 17]: 336
+  infinite: product cycle over F_2                           [3, 5, 10]: 42
+  infinite: product cycle over F_2                           [3, 5, 11]: 7
+  infinite: product cycle over F_2                           [3, 5, 3]: 514752
+  infinite: product cycle over F_2                           [3, 5, 4]: 477120
+  infinite: product cycle over F_2                           [3, 5, 5]: 258048
+  infinite: product cycle over F_2                           [3, 5, 6]: 92148
+  infinite: product cycle over F_2                           [3, 5, 7]: 26068
+  infinite: product cycle over F_2                           [3, 5, 8]: 3948
+  infinite: product cycle over F_2                           [3, 5, 9]: 742
+  test of Lemmas T, T' [series; cut ranks of the top state]  [3, 5, 3, 2, 1, '|', 1, 1, 1, 1]: 4032
+  test of Lemmas T, T' [series; cut ranks of the top state]  [3, 5, 4, 2, 1, '|', 1, 1, 1, 1]: 18480
+  test of Lemmas T, T' [series; cut ranks of the top state]  [3, 5, 4, 2, 1, '|', 1, 2, 2, 1]: 168
+  test of Lemmas T, T' [series; cut ranks of the top state]  [3, 5, 4, 3, 2, 1, '|', 1, 1, 1, 1, 1]: 2352
+  test of Lemmas T, T' [series; cut ranks of the top state]  [3, 5, 5, 2, 1, '|', 1, 1, 1, 1]: 4536
+  test of Lemmas T, T' [series; cut ranks of the top state]  [3, 5, 5, 3, 2, 1, '|', 1, 1, 1, 1, 1]: 1680
+  test of Lemmas T, T' [series; cut ranks of the top state]  [3, 5, 5, 4, 2, 1, '|', 1, 1, 1, 1, 1]: 336
+finite: 1811880 subspaces, 22 distinct Hilbert series, all with tails in the Iyudu-Shkarin lists; max top degree: 7
+undecided: 0
+product states over F_7: 480000 random 6-point product-path spaces K (dim K = 5 required)
+    edges dependent: 2238
+    product cycle (infinite): 127691
+    ('longest product state: 6 sites', 'finite, top degree 6'): 336218
+    ('longest product state: 6 sites', 'finite, top degree 7'): 1499
+    ('longest product state: 7 sites', 'finite, top degree 7'): 12354
+  checks on product states of 7 sites in finite algebras / of 8 sites (test bed for the proof of Theorem P4):
+    ('4 consecutive points in a plane', False): 12354
+    ('every 5 consecutive edges independent', True): 12354
+    ('points pairwise distinct', True): 12354
+    ('rank of [p_0..p_5], [p_1..p_6]', (3, 3)): 12354
+    ('series', (3, 5, 5, 4, 3, 2, 1)): 8596
+    ('series', (3, 5, 6, 4, 3, 2, 1)): 2963
+    ('series', (3, 5, 6, 6, 5, 3, 1)): 795
+    ('zero coefficients of the relation among E_0..E_5', ()): 10012
+    ('zero coefficients of the relation among E_0..E_5', (1, 3)): 823
+    ('zero coefficients of the relation among E_0..E_5', (1, 4)): 758
+    ('zero coefficients of the relation among E_0..E_5', (2, 4)): 761
+product states over F_11: 160000 random 6-point product-path spaces K (dim K = 5 required)
+    edges dependent: 154
+    product cycle (infinite): 20438
+    ('longest product state: 6 sites', 'finite, top degree 6'): 136613
+    ('longest product state: 6 sites', 'finite, top degree 7'): 229
+    ('longest product state: 7 sites', 'finite, top degree 7'): 2566
+  checks on product states of 7 sites in finite algebras / of 8 sites (test bed for the proof of Theorem P4):
+    ('4 consecutive points in a plane', False): 2566
+    ('every 5 consecutive edges independent', True): 2566
+    ('points pairwise distinct', True): 2566
+    ('rank of [p_0..p_5], [p_1..p_6]', (3, 3)): 2566
+    ('series', (3, 5, 5, 4, 3, 2, 1)): 2044
+    ('series', (3, 5, 6, 4, 3, 2, 1)): 411
+    ('series', (3, 5, 6, 6, 5, 3, 1)): 111
+    ('zero coefficients of the relation among E_0..E_5', ()): 2253
+    ('zero coefficients of the relation among E_0..E_5', (1, 3)): 103
+    ('zero coefficients of the relation among E_0..E_5', (1, 4)): 106
+    ('zero coefficients of the relation among E_0..E_5', (2, 4)): 104
+product states over Q (integer points with entries in -2..2, arithmetic mod the 22-bit prime): 800000 random 6-point product-path spaces K (dim K = 5 required)
+    edges dependent: 3864
+    product cycle (infinite): 215219
+    ('longest product state: 6 sites', 'alive at cap'): 5620
+    ('longest product state: 6 sites', 'finite, top degree 6'): 572149
+    ('longest product state: 6 sites', 'finite, top degree 7'): 2258
+    ('longest product state: 7 sites', 'alive at cap'): 560
+    ('longest product state: 7 sites', 'finite, top degree 7'): 271
+    ('longest product state: 8 sites', 'alive at cap'): 52
+    ('longest product state: 9 sites', 'alive at cap'): 7
+  checks on product states of 7 sites in finite algebras / of 8 sites (test bed for the proof of Theorem P4):
+    ('4 consecutive points in a plane', False): 271
+    ('8 sites: [5 consecutive edges independent, zero coeffs of relation on E_0..E_5, on E_1..E_6, exists g: g p_i ~ p_(i+2) and (g (x) g) K = K, verdict]', False, 'dim != 1', 'dim != 1', False, 'alive at cap'): 7
+    ('8 sites: [5 consecutive edges independent, zero coeffs of relation on E_0..E_5, on E_1..E_6, exists g: g p_i ~ p_(i+2) and (g (x) g) K = K, verdict]', False, 'dim != 1', (4, 5), False, 'alive at cap'): 21
+    ('8 sites: [5 consecutive edges independent, zero coeffs of relation on E_0..E_5, on E_1..E_6, exists g: g p_i ~ p_(i+2) and (g (x) g) K = K, verdict]', False, (0, 1), 'dim != 1', False, 'alive at cap'): 24
+    ('8 sites: [5 consecutive edges independent, zero coeffs of relation on E_0..E_5, on E_1..E_6, exists g: g p_i ~ p_(i+2) and (g (x) g) K = K, verdict]', False, (4, 5), (3, 4), False, 'alive at cap'): 2
+    ('8 sites: [5 consecutive edges independent, zero coeffs of relation on E_0..E_5, on E_1..E_6, exists g: g p_i ~ p_(i+2) and (g (x) g) K = K, verdict]', True, (2, 3), (1, 2), False, 'alive at cap'): 3
+    ('8 sites: [5 consecutive edges independent, zero coeffs of relation on E_0..E_5, on E_1..E_6, exists g: g p_i ~ p_(i+2) and (g (x) g) K = K, verdict]', True, (3, 4), (2, 3), False, 'alive at cap'): 2
+    ('every 5 consecutive edges independent', True): 271
+    ('points pairwise distinct', True): 271
+    ('rank of [p_0..p_5], [p_1..p_6]', (3, 3)): 271
+    ('series', (3, 5, 5, 4, 3, 2, 1)): 81
+    ('series', (3, 5, 6, 4, 3, 2, 1)): 150
+    ('series', (3, 5, 6, 6, 5, 3, 1)): 40
+    ('zero coefficients of the relation among E_0..E_5', ()): 137
+    ('zero coefficients of the relation among E_0..E_5', (1, 3)): 58
+    ('zero coefficients of the relation among E_0..E_5', (1, 4)): 38
+    ('zero coefficients of the relation among E_0..E_5', (2, 4)): 38
+  explicit example over Q: points p_0..p_6 = [(2, 0, -1), (0, 1, 0), (1, 0, 1), (0, 1, -1), (1, 0, -2), (0, 0, 1), (0, 1, -2)]
+    K rows = [[0, 0, 0, 1, 0, 1, 0, 0, 0], [0, 1, -1, 0, 0, 0, 0, 1, -1], [0, 0, 0, 1, 0, -2, -1, 0, 2], [0, 0, 1, 0, 0, 0, 0, 0, -2], [0, 0, 0, 0, 0, 0, 0, 1, -2]]
+    all six edges p_i (x) p_(i+1) lie in K (exact rank check); exact series over Q: [3, 5, 6, 4, 3, 2, 1, 0]
+  fixed example over Q: points p_0..p_6 = [(2, 0, -1), (0, 1, 0), (1, 0, 1), (0, 1, -1), (1, 0, -2), (0, 0, 1), (0, 1, -2)], K = span of p_i (x) p_(i+1), i = 0..4 (dim 5, contains p_5 (x) p_6:
+    exact rank check); exact series over Q: [3, 5, 6, 4, 3, 2, 1, 0]
+hill climbing over Q (mod P), dim K = 5: 320 climbs of 1500 steps (480000 algebras); final top degrees: {6: 9, 7: 311}
+    best: (top, D_top, D_top-1, ...) = (7, 1, 3, 5, 6, 6, 5, 3)
+    K rows = [[1, -3, 1, 0, 0, 0, 0, -1, 2], [0, 0, 0, 1, 0, 0, 0, -2, 0], [4, -1, -2, -1, 0, 0, 0, -1, 2], [-1, 1, 5, -1, 0, 0, 0, 1, -1], [0, 0, 0, -2, 0, 0, 0, 1, 0]]
+    exact over Q: D = [3, 5, 6, 6, 5, 3, 1, 0]
+PARTIAL census over F_3, dim K = 5: all 1851542 subspaces K containing e_0 (x) e_1 and e_1 (x) c, c = e_2 or e_0 + e_1 (expected 2 x 925771)
+    infinite: Iyudu-Shkarin tail: 14888
+    infinite: finite Groebner basis, cycle: 1508
+    infinite: product cycle over F_3: 317444
+    ('finite', (3, 5, 3)): 863038
+    ('finite', (3, 5, 3, 1)): 151212
+    ('finite', (3, 5, 3, 2, 1)): 9028
+    ('finite', (3, 5, 4)): 201944
+    ('finite', (3, 5, 4, 1)): 119348
+    ('finite', (3, 5, 4, 2)): 58348
+    ('finite', (3, 5, 4, 2, 1)): 24454
+    ('finite', (3, 5, 4, 3, 1)): 780
+    ('finite', (3, 5, 4, 3, 2, 1)): 2452
+    ('finite', (3, 5, 5)): 10792
+    ('finite', (3, 5, 5, 1)): 17136
+    ('finite', (3, 5, 5, 2)): 27392
+    ('finite', (3, 5, 5, 2, 1)): 3780
+    ('finite', (3, 5, 5, 3)): 104
+    ('finite', (3, 5, 5, 3, 1)): 14906
+    ('finite', (3, 5, 5, 3, 2, 1)): 1516
+    ('finite', (3, 5, 5, 4, 2)): 6402
+    ('finite', (3, 5, 5, 4, 2, 1)): 240
+    ('finite', (3, 5, 5, 4, 3, 2, 1)): 102
+    ('finite', (3, 5, 6, 4)): 462
+    ('finite', (3, 5, 6, 4, 1)): 2716
+    ('finite', (3, 5, 6, 4, 2, 1)): 144
+    ('finite', (3, 5, 6, 4, 3, 2, 1)): 60
+    ('finite', (3, 5, 6, 5, 2)): 84
+    ('finite', (3, 5, 6, 5, 3)): 12
+    ('finite', (3, 5, 6, 5, 3, 1)): 716
+    ('finite', (3, 5, 6, 6, 5, 3, 1)): 534
+    finite series: 27 distinct, max top degree 7; undecided: 0
+addendum (dim K = 4, F_2): subspaces with D_3 >= 5, by (D_3, length of the shortest product cycle over F_2; None = no cycle); and the test of Lemmas T, T' on all finite algebras with series ending in 2, 1
+    test of Lemmas T, T' [series; cut ranks of the top state] [3, 4, 2, 1, '|', 1, 1, 1]: 32424
+    test of Lemmas T, T' [series; cut ranks of the top state] [3, 4, 3, 2, 1, '|', 1, 1, 1, 1]: 2352
+    D_3, shortest product cycle [5, 1]: 3528
+    D_3, shortest product cycle [5, 2]: 252
+    D_3, shortest product cycle [5, 3]: 168
+    D_3, shortest product cycle [6, 1]: 714
+    D_3, shortest product cycle [6, 2]: 28
+    D_3, shortest product cycle [7, 1]: 42
+    D_3, shortest product cycle [8, 1]: 7

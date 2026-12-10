@@ -1,0 +1,9 @@
+d = 4, generic r = 7: dims mod P [4, 9, 8, 0]
+d = 4, generic r = 8: dims mod P [4, 8, 0]
+d = 4, r = 5 (free): exact dims over Q [4, 11, 24, 42, 56, 70, 98, 126, 138, 127, 98, 66, 38, 12, 0]  =>  lifetime 14
+d = 4, r = 5 (z2): exact dims over Q [4, 11, 25, 48, 79, 114, 138, 145, 140, 121, 90, 55, 30, 14, 5, 1, 0]  =>  lifetime 16
+d = 4, r = 6 (free): exact dims over Q [4, 10, 16, 14, 16, 14, 11, 7, 3, 1, 0]  =>  lifetime 10
+d = 4, r = 6 (z2): exact dims over Q [4, 10, 20, 33, 46, 51, 48, 38, 28, 19, 12, 7, 3, 1, 0]  =>  lifetime 14
+d = 4, r = 7 (z2): exact dims over Q [4, 9, 16, 24, 30, 29, 24, 16, 8, 4, 1, 0]  =>  lifetime 11
+d = 4, r = 8 (z2): exact dims over Q [4, 8, 5, 4, 3, 1, 0]  =>  lifetime 6
+DONE

@@ -1,0 +1,25 @@
+instances = 6241, mismatches = 0
+sector                     n  FF on 3x3 torus
+all/all                    1                1
+all/cross                 50               50
+all/empty                  2                0
+all/fin                   72               30
+all/half                  12               12
+all/mob                   20               20
+cross/cross              625              365
+cross/empty               50                0
+cross/fin               1800              312
+cross/half               300              108
+cross/mob                500              196
+empty/empty                1                0
+empty/fin                 72                0
+empty/half                12                0
+empty/mob                 20                0
+fin/fin                 1296              105
+fin/half                 432               72
+fin/mob                  720              120
+half/half                 36               12
+half/mob                 120               44
+mob/mob                  100               40
+checkerboard instance: zero-energy product state on the 2-, 4- and 6-torus; kernel dim on the 3-torus = 0
+ALL CHECKS PASSED

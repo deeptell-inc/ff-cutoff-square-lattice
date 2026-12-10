@@ -1,0 +1,16 @@
+d = 2: 256 pairs (H,V), 51 symmetry classes
+   largest tileable square 1                 113
+   largest tileable square 2                  16
+   all sizes (periodic certificate)          127
+   max horizontal period needed: 2
+   classical cutoff = 3
+   an extremal instance:  H = [[0, 1], [0, 0]]  V = [[1, 0], [0, 1]]
+d = 3: 262144 pairs (H,V), 7591 symmetry classes
+   largest tileable square 1               31641
+   largest tileable square 2               43644
+   largest tileable square 3                1536
+   all sizes (periodic certificate)       185323
+   max horizontal period needed: 4
+   classical cutoff = 4
+   an extremal instance:  H = [[0, 0, 1], [1, 0, 0], [0, 0, 0]]  V = [[1, 1, 0], [1, 1, 1], [0, 1, 1]]
+DONE

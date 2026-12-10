@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+classical_d4
+*.so

@@ -1,0 +1,140 @@
+Classical cutoff, exhaustive over all (H,V): output of classical_d4.c
+Build: cc -O2 -o classical_d4 classical_d4.c ; run: ./classical_d4 D [nproc=16] [nmax=7] [nosym]
+T(H,V) = sup{L : a valid L x L pattern exists}.  T = infinity is certified by a valid pattern on an n x q torus
+(closed walks of length n in one direction, cycle of such rows in the other; both directions tried).
+T finite is certified by exhaustive transfer: a T x T pattern exists, no (T+1) x (T+1) pattern exists.
+m = min(T(H,all), T(all,V)) is the 1D chain bound (longest walk if acyclic, else infinity); T <= m is asserted.
+
+==================== VALIDATION 1: d = 2 (required: inf 127, T=1 113, T=2 16) ====================
+d = 2: 256 pairs (H,V); 9 H-classes x 16 V; H reduced by S_d x transpose, orbit-weighted; nmax = 7
+  T = infinity (torus certificate)            127
+  T = 1                                         113
+  T = 2                                          16
+  UNRESOLVED                                    0
+  max finite T = 2, attained by 16 pairs; classical cutoff = 3  (exact: nothing unresolved)
+  extremal instance 1: H = [[0,1],[0,0]]  V = [[1,0],[0,1]]  [1D values: T(H,all) = 2, T(all,V) = inf]
+  extremal instance 2: H = [[1,0],[0,1]]  V = [[0,1],[0,0]]  [1D values: T(H,all) = inf, T(all,V) = 2]
+  extremal instance 3: H = [[1,1],[0,1]]  V = [[0,1],[0,0]]  [1D values: T(H,all) = inf, T(all,V) = 2]
+  finite T versus the 1D bound m = min(T(H,all), T(all,V))  (rows T, columns m = 1,2,3,4,inf):
+    T = 1:          31          40           0           0          42   | T < m (genuinely 2D): 82, T = m (forced by one direction): 31
+    T = 2:           0          16           0           0           0   | T < m (genuinely 2D): 0, T = m (forced by one direction): 16
+  genuinely two-dimensional obstructions (finite T < m), all T: 82
+  extremal class T = 2: finiteness forced by one direction alone (T = m)? YES for ALL pairs: 16 of 16 pairs have T = m
+  T = infinity certificates by minimal period n = min(horizontal, vertical); 'h' = horizontal period n works,
+  'v' = only the vertical period n works:
+    n = 1: h          116  v            4
+    n = 2: h            7  v            0
+  max period needed = 2; e.g. (h) H = [[0,1],[1,0]] V = [[0,1],[1,0]]
+
+==================== VALIDATION 2: d = 3 (required: inf 185,323; T=1 31,641; T=2 43,644; T=3 1,536) ====================
+d = 3: 262144 pairs (H,V); 74 H-classes x 512 V; H reduced by S_d x transpose, orbit-weighted; nmax = 7
+  T = infinity (torus certificate)         185323
+  T = 1                                       31641
+  T = 2                                       43644
+  T = 3                                        1536
+  UNRESOLVED                                    0
+  max finite T = 3, attained by 1536 pairs; classical cutoff = 4  (exact: nothing unresolved)
+  extremal instance 1: H = [[1,1,0],[1,1,0],[0,0,1]]  V = [[0,0,1],[1,0,0],[0,0,0]]  [1D values: T(H,all) = inf, T(all,V) = 3]
+  extremal instance 2: H = [[1,0,1],[1,1,0],[0,0,1]]  V = [[0,0,1],[1,0,0],[0,0,0]]  [1D values: T(H,all) = inf, T(all,V) = 3]
+  extremal instance 3: H = [[1,1,1],[1,1,0],[0,0,1]]  V = [[0,0,1],[1,0,0],[0,0,0]]  [1D values: T(H,all) = inf, T(all,V) = 3]
+  finite T versus the 1D bound m = min(T(H,all), T(all,V))  (rows T, columns m = 1,2,3,4,inf):
+    T = 1:        1023        7704        3000           0       19914   | T < m (genuinely 2D): 30618, T = m (forced by one direction): 1023
+    T = 2:           0        4416        7296           0       31932   | T < m (genuinely 2D): 39228, T = m (forced by one direction): 4416
+    T = 3:           0           0        1536           0           0   | T < m (genuinely 2D): 0, T = m (forced by one direction): 1536
+  genuinely two-dimensional obstructions (finite T < m), all T: 69846
+  extremal class T = 3: finiteness forced by one direction alone (T = m)? YES for ALL pairs: 1536 of 1536 pairs have T = m
+  T = infinity certificates by minimal period n = min(horizontal, vertical); 'h' = horizontal period n works,
+  'v' = only the vertical period n works:
+    n = 1: h       160192  v         8640
+    n = 2: h        14433  v          110
+    n = 3: h         1948  v            0
+  max period needed = 3; e.g. (h) H = [[0,1,1],[0,1,1],[1,0,0]] V = [[0,1,0],[0,0,1],[1,0,0]]
+
+---- d = 3 again WITHOUT symmetry reduction (checks the orbit weighting) ----
+d = 3: 262144 pairs (H,V); 512 H-classes x 512 V; no symmetry reduction; nmax = 7
+  T = infinity (torus certificate)         185323
+  T = 1                                       31641
+  T = 2                                       43644
+  T = 3                                        1536
+  UNRESOLVED                                    0
+  max finite T = 3, attained by 1536 pairs; classical cutoff = 4  (exact: nothing unresolved)
+  -> histogram, T-versus-m table and period table identical to the reduced run: YES
+
+==================== RESULT: d = 4, all 2^32 pairs ====================
+d = 4: 4294967296 pairs (H,V); 1740 H-classes x 65536 V; H reduced by S_d x transpose, orbit-weighted; nmax = 7
+  T = infinity (torus certificate)     3690678691
+  T = 1                                    54139085
+  T = 2                                   469820032
+  T = 3                                    78132144
+  T = 4                                     2192544
+  T = 5                                        4800
+  UNRESOLVED                                    0
+  max finite T = 5, attained by 4800 pairs; classical cutoff = 6  (exact: nothing unresolved)
+  extremal instance 1: H = [[0,0,1,1],[1,0,0,1],[0,1,0,0],[1,0,0,0]]  V = [[1,1,1,0],[1,0,0,1],[1,0,1,0],[0,1,0,0]]  [1D values: T(H,all) = inf, T(all,V) = inf]
+  extremal instance 2: H = [[0,1,1,1],[1,0,0,1],[1,0,1,0],[1,1,0,0]]  V = [[0,0,1,0],[0,0,1,1],[0,1,0,1],[1,0,0,0]]  [1D values: T(H,all) = inf, T(all,V) = inf]
+  extremal instance 3: H = [[1,1,1,1],[1,0,0,1],[1,0,1,0],[1,1,0,0]]  V = [[0,0,1,0],[0,0,0,1],[0,1,0,1],[1,0,0,0]]  [1D values: T(H,all) = inf, T(all,V) = inf]
+  finite T versus the 1D bound m = min(T(H,all), T(all,V))  (rows T, columns m = 1,2,3,4,inf):
+    T = 1:      131071     4600816     5054064     1073664    43279470   | T < m (genuinely 2D): 54008014, T = m (forced by one direction): 131071
+    T = 2:           0     6663808    23879136    16615296   422661792   | T < m (genuinely 2D): 463156224, T = m (forced by one direction): 6663808
+    T = 3:           0           0     5554176     5732352    66845616   | T < m (genuinely 2D): 72577968, T = m (forced by one direction): 5554176
+    T = 4:           0           0           0     1572864      619680   | T < m (genuinely 2D): 619680, T = m (forced by one direction): 1572864
+    T = 5:           0           0           0           0        4800   | T < m (genuinely 2D): 4800, T = m (forced by one direction): 0
+  genuinely two-dimensional obstructions (finite T < m), all T: 590366686
+  extremal class T = 5: finiteness forced by one direction alone (T = m)? NO, for NO pair (all genuinely 2D): 0 of 4800 pairs have T = m
+  T = infinity certificates by minimal period n = min(horizontal, vertical); 'h' = horizontal period n works,
+  'v' = only the vertical period n works:
+    n = 1: h   3133018112  v    190713856
+    n = 2: h    297514405  v      8058810
+    n = 3: h     57194616  v       161208
+    n = 4: h      3340596  v            0
+    n = 5: h       677088  v            0
+  max period needed = 5; e.g. (h) H = [[0,0,1,1],[1,0,0,1],[0,1,0,0],[1,0,0,0]] V = [[1,0,1,0],[1,0,0,0],[0,0,0,1],[0,1,0,0]]
+  wall time: 1.4 s on 16 processes; stderr (UNRESOLVED / BUG lines): 0 lines
+
+---- d = 4 again WITHOUT symmetry reduction (all 65536 x 65536 pairs classified individually, 51 s) ----
+d = 4: 4294967296 pairs (H,V); 65536 H-classes x 65536 V; no symmetry reduction; nmax = 7
+  T = infinity (torus certificate)     3690678691
+  T = 1                                    54139085
+  T = 2                                   469820032
+  T = 3                                    78132144
+  T = 4                                     2192544
+  T = 5                                        4800
+  UNRESOLVED                                    0
+  -> histogram, T-versus-m table and period table identical to the reduced run: YES; stderr lines: 0
+
+==================== VALIDATION 3: cross-check against the Python reference classical_cutoff.py ====================
+(reference functions tiles / periodic / lifetime called unmodified; rule: reference finite -> equal T;
+ reference infinity -> infinity; reference UNRESOLVED -> infinity or T >= 8)
+extremal: reference tiles 4x4,5x5,6x6 = [True, True, False]; no period <= 6 either way: True   H=[[0,0,1,1],[1,0,0,1],[0,1,0,0],[1,0,0,0]] V=[[1,1,1,0],[1,0,0,1],[1,0,1,0],[0,1,0,0]]
+extremal: reference tiles 4x4,5x5,6x6 = [True, True, False]; no period <= 6 either way: True   H=[[0,1,1,1],[1,0,0,1],[1,0,1,0],[1,1,0,0]] V=[[0,0,1,0],[0,0,1,1],[0,1,0,1],[1,0,0,0]]
+extremal: reference tiles 4x4,5x5,6x6 = [True, True, False]; no period <= 6 either way: True   H=[[1,1,1,1],[1,0,0,1],[1,0,1,0],[1,1,0,0]] V=[[0,0,1,0],[0,0,0,1],[0,1,0,1],[1,0,0,0]]
+max-period example: reference minimal horizontal period 5, vertical 5 (0 = none <= 8); expected min = 5: True
+reference sample (seed 1, densities 0.2-0.7): 20000 pairs, disagreements with reference lifetime(): 0
+   reference classes: {'T=1': 2065, 'T=2': 3632, 'T=3': 441, 'T=4': 27, 'UNRESOLVED': 2, 'inf': 13833}
+   reference-UNRESOLVED pair: H = [[0, 1, 0, 0], [0, 0, 0, 1], [0, 0, 0, 1], [1, 0, 1, 0]]  V = [[0, 0, 0, 1], [0, 1, 1, 1], [1, 0, 0, 0], [1, 1, 1, 1]]
+      classical_d4: T = inf, minimal period 5 (horizontal)
+      reference periodic(H,V,pmax=8) = 5; periodic(V,H,pmax=8) [vertical] = 5
+   reference-UNRESOLVED pair: H = [[0, 0, 0, 1], [1, 0, 1, 1], [1, 1, 0, 1], [0, 1, 1, 1]]  V = [[0, 1, 1, 0], [1, 0, 0, 0], [1, 0, 1, 1], [0, 1, 0, 0]]
+      classical_d4: T = inf, minimal period 5 (horizontal)
+      reference periodic(H,V,pmax=8) = 5; periodic(V,H,pmax=8) [vertical] = 5
+second sample (seed 12345, densities 0.2-0.7): 5000 pairs, disagreements with reference lifetime(): 0
+   reference classes: {'T=1': 508, 'T=2': 877, 'T=3': 117, 'T=4': 4, 'inf': 3494}
+uniform random sample (seed 99): 3000 pairs, disagreements with reference lifetime(): 0
+   reference classes: {'T=1': 31, 'T=2': 346, 'T=3': 54, 'inf': 2569}
+CROSS-CHECK PASSED
+
+==================== SUMMARY ====================
+d = 4: max finite T = 5 (4,800 of 4,294,967,296 pairs); classical cutoff = 6; exact, nothing unresolved.
+Every T = infinity pair has a torus certificate with horizontal or vertical period <= 5
+(horizontal period n suffices for n = 4, 5; 'vertical only' occurs up to n = 3).
+The two pairs left UNRESOLVED by the reference sample both have T = infinity with minimal period 5 (> its PMAX = 4).
+Structural question: for d = 2 and d = 3 the extremal class is forced by one direction alone (T = m for all
+extremal pairs).  For d = 4 it is NOT: all 4,800 pairs with T = 5 have T(H,all) = T(all,V) = infinity, i.e. H and V
+each contain a directed cycle and the obstruction is genuinely two-dimensional (T = 5 exceeds the 1D maximum 4).
+Genuinely 2D finite pairs (T < m) by T:  d = 3: T=1 30,618; T=2 39,228; T=3 0 (total 69,846 of 76,821 finite).
+                                         d = 4: T=1 54,008,014; T=2 463,156,224; T=3 72,577,968; T=4 619,680; T=5 4,800
+                                                (total 590,366,686 of 604,288,605 finite).
+
+Extremal class, full independent check: all T = 5 pairs with canonical H: 164 (orbit-weighted 4800); reference tiles 5x5 yes, 6x6 no, H and V both cyclic: 164 of 164
+Note on periods: 'max period needed' here is the maximum over pairs of the MINIMUM over both directions
+(d = 3: 3, d = 4: 5).  The reference reports the horizontal-only period (d = 3: 4), so the two are not comparable.

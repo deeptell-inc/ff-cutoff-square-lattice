@@ -1,0 +1,522 @@
+##### python z2_family.py   (default run)
+
+=== WP1: coverage (exact: over Q for field 0, over F_p otherwise) ===
+  S1 [Q; certificates_data.md part A]: dim R0 = 2, type II.8 = family (9.12), alpha^2 = -9/10 (exact over Q); B series [2, 2]; D_n mod 4194329 = [3, 6, 10, 14, 16, 17, 17, 16, 14, 11, 7, 3, 1]
+  lifetime 13, hill climb in the family [Q; qutrit_structure_output.txt]: dim R0 = 2, type II.8 = family (9.12), alpha^2 = 9/2 (exact over Q); B series [2, 2]; D_n mod 4194329 = [3, 6, 10, 14, 16, 17, 17, 16, 14, 11, 7, 3, 1]
+  lifetime 13, unrestricted hill climb [Q; qutrit_long_paths_search_output.txt]: dim R0 = 2, type II.8 = family (9.12), alpha^2 = -8/7 (exact over Q); B series [2, 2]; D_n mod 4194329 = [3, 6, 10, 14, 16, 17, 17, 16, 14, 11, 7, 3, 1]
+  L11 [Q; qutrit_long_paths_search_output.txt]: dim R0 = 2, type II.8 = family (9.12), alpha^2 = -4 (exact over Q); B series [2, 2]; D_n mod 4194329 = [3, 6, 10, 14, 16, 16, 15, 13, 10, 6, 2]
+  L10 [Q; qutrit_long_paths_search_output.txt]: dim R0 = 2, type II.2, alpha^2 = None (exact over Q); B series [2, 2, 1]; D_n mod 4194329 = [3, 6, 10, 14, 16, 15, 13, 10, 6, 2]
+  S2 [F_13; certificates_data.md part D]: dim R0 = 2, type II.8 = family (9.12), alpha^2 = 2; B series [2, 2]; D_n  = [3, 6, 10, 14, 16, 12, 7, 6, 5, 4, 3, 2, 1]
+  lifetime 13 over F_5 [F_5; qutrit_structure_output.txt]: dim R0 = 2, type II.8 = family (9.12), alpha^2 = 1; B series [2, 2]; D_n  = [3, 6, 10, 14, 16, 17, 17, 16, 14, 11, 7, 3, 1]
+  lifetime 13 over F_7 [F_7; qutrit_structure_output.txt]: dim R0 = 2, type II.8 = family (9.12), alpha^2 = 2; B series [2, 2]; D_n  = [3, 6, 10, 14, 16, 17, 17, 16, 14, 11, 7, 3, 1]
+  lifetime 13 over F_11 [F_11; qutrit_structure_output.txt]: dim R0 = 2, type II.8 = family (9.12), alpha^2 = 8; B series [2, 2]; D_n  = [3, 6, 10, 14, 16, 17, 17, 16, 14, 11, 7, 3, 1]
+  lifetime 13 over F_13 [F_13; qutrit_structure_output.txt]: dim R0 = 2, type II.8 = family (9.12), alpha^2 = 6; B series [2, 2]; D_n  = [3, 6, 10, 14, 16, 17, 17, 16, 14, 11, 7, 3, 1]
+  lifetime 13 over F_17 [F_17; qutrit_structure_output.txt]: dim R0 = 2, type II.8 = family (9.12), alpha^2 = 6; B series [2, 2]; D_n  = [3, 6, 10, 14, 16, 17, 17, 16, 14, 11, 7, 3, 1]
+  lifetime 13 over F_19 [F_19; qutrit_structure_output.txt]: dim R0 = 2, type II.8 = family (9.12), alpha^2 = 8; B series [2, 2]; D_n  = [3, 6, 10, 14, 16, 17, 17, 16, 14, 11, 7, 3, 1]
+  D_3 check over F_101 (400 random members): type II.8 always 10; type II.2: 11 iff g = (y + cz)^2 mod zz, else 10
+
+=== WP2: the factor [m] (ranks over F_101; the series mod 101 equal the series over Q) ===
+  S1: series [3, 6, 10, 14, 16, 17, 17, 16, 14, 11, 7, 3, 1] = [8] * [1, 2, 3, 4, 4, 2, 1]; right multiplication by a linear form u
+    nilpotency index of u over the 10303 points of P^2(F_101): {2: 1, 5: 1, 6: 2, 7: 98, 8: 103, 9: 100, 10: 99, 11: 99, 12: 99, 13: 187, 14: 9514}
+      index 7: 98 points, on the line(s) 1a+67b+0c=0
+      index 8: 103 points, on the line(s) 0a+0b+1c=0
+      index 9: 100 points, on the line(s) 1a+0b+0c=0
+      index 10: 99 points, on the line(s) 0a+1b+0c=0
+      index 11: 99 points, on the line(s) 1a+0b+68c=0
+      index 12: 99 points, on the line(s) 1a+75b+0c=0
+      index 13: 187 points, on the line(s) 1a+35b+6c=0
+    u with u^8 = 0, u^7 != 0: 103; dim coker of multiplication by them: {17: 1, 25: 97, 28: 1, 41: 1, 43: 1, 44: 1, 58: 1}; A free over k[u]/(u^8) (needs dim coker = 17): 1 such u
+    200 random u: coker series [1, 2, 3, 4, 4, 2, 1, 0] for 194 of them (= cofactor: True)
+    u = (1, 2, 3): ker(.u) in degree 7 is spanned by one element w; series of A.w (from degree 7) = [1, 2, 3, 4, 4, 2, 1]; equals the cofactor, so ann(u) = A.w: True
+  L11: series [3, 6, 10, 14, 16, 16, 15, 13, 10, 6, 2] = [7] * [1, 2, 3, 4, 4, 2]; left multiplication by a linear form u
+    nilpotency index of u over the 10303 points of P^2(F_101): {2: 1, 6: 101, 7: 102, 8: 100, 9: 99, 10: 99, 11: 98, 12: 9703}
+      index 6: 101 points, on the line(s) 1a+0b+0c=0
+      index 7: 102 points, on the line(s) 1a+0b+100c=0
+      index 8: 100 points, on the line(s) 0a+1b+0c=0
+      index 9: 99 points, on the line(s) 1a+33b+67c=0
+      index 10: 99 points, on the line(s) 1a+22b+0c=0
+      index 11: 98 points, on the line(s) 1a+46b+47c=0
+    u with u^7 = 0, u^6 != 0: 102; dim coker of multiplication by them: {16: 1, 24: 98, 38: 1, 39: 1, 58: 1}; A free over k[u]/(u^7) (needs dim coker = 16): 1 such u
+    200 random u: coker series [1, 2, 3, 4, 4, 2, 0] for 192 of them (= cofactor: True)
+    u = (1, 2, 3): ker(.u) in degree 6 is spanned by one element w; series of A.w (from degree 6) = [1, 2, 3, 4, 4, 2]; equals the cofactor, so ann(u) = A.w: True
+  L10: series [3, 6, 10, 14, 16, 15, 13, 10, 6, 2] = [6] * [1, 2, 3, 4, 4, 2]; right multiplication by a linear form u
+    nilpotency index of u over the 10303 points of P^2(F_101): {2: 1, 6: 102, 7: 101, 8: 100, 9: 100, 10: 98, 11: 9801}
+      index 6: 102 points, on the line(s) 0a+0b+1c=0
+      index 7: 101 points, on the line(s) 1a+0b+0c=0
+      index 8: 100 points, on the line(s) 1a+100b+0c=0
+      index 9: 100 points, on the line(s) 1a+0b+99c=0
+      index 10: 98 points, on the line(s) 1a+1b+8c=0
+    u with u^6 = 0, u^5 != 0: 102; dim coker of multiplication by them: {16: 1, 20: 99, 35: 1, 37: 1}; A free over k[u]/(u^6) (needs dim coker = 16): 1 such u
+    200 random u: coker series [1, 2, 3, 4, 4, 2, 0] for 190 of them (= cofactor: True)
+    u = (1, 2, 3): ker(.u) in degree 5 is spanned by one element w; series of A.w (from degree 5) = [1, 2, 3, 4, 4, 2]; equals the cofactor, so ann(u) = A.w: True
+
+=== WP2, exact over Q: the distinguished linear form u0 ===
+  S1: u0 = 3*x - y - 2*z, right multiplication; D_n over Q = [3, 6, 10, 14, 16, 17, 17, 16, 14, 11, 7, 3, 1]
+    u0^8 = 0 and u0^7 != 0 exactly: True; coker series [1, 2, 3, 4, 4, 2, 1] (sum 17), dim A = 136 = 8 * 17  =>  A free of rank 17 over k[u0]/(u0^8): True
+    Lemma E: (A/Au0)_n = 0 for n >= 7 and u0^8 = 0 give A_n = 0 for n >= 14: the bound is attained (lifetime 13)
+    det R = 2*y*z*(3*x - y - 2*z);  det L = z*(2*x**2 + 6*x*y - 3*x*z + y*z);  u0 divides det R: True
+  lifetime 13, hill climb in the family: u0 = 2*x + y + 3*z, right multiplication; D_n over Q = [3, 6, 10, 14, 16, 17, 17, 16, 14, 11, 7, 3, 1]
+    u0^8 = 0 and u0^7 != 0 exactly: True; coker series [1, 2, 3, 4, 4, 2, 1] (sum 17), dim A = 136 = 8 * 17  =>  A free of rank 17 over k[u0]/(u0^8): True
+    Lemma E: (A/Au0)_n = 0 for n >= 7 and u0^8 = 0 give A_n = 0 for n >= 14: the bound is attained (lifetime 13)
+    det R = z*(x - y - 2*z)*(2*x + y + 3*z);  det L = -z*(3*x*y - 4*x*z - 4*y**2 + 5*y*z - 2*z**2);  u0 divides det R: True
+  lifetime 13, unrestricted hill climb: u0 = x + 2*y - z, left multiplication; D_n over Q = [3, 6, 10, 14, 16, 17, 17, 16, 14, 11, 7, 3, 1]
+    u0^8 = 0 and u0^7 != 0 exactly: True; coker series [1, 2, 3, 4, 4, 2, 1] (sum 17), dim A = 136 = 8 * 17  =>  A free of rank 17 over k[u0]/(u0^8): True
+    Lemma E: (A/Au0)_n = 0 for n >= 7 and u0^8 = 0 give A_n = 0 for n >= 14: the bound is attained (lifetime 13)
+    det R = 2*(x + z)*(x**2 - 4*y*z + 4*z**2);  det L = 2*(x + z)*(x + 2*y - z)*(2*x + y - z);  u0 divides det L: True
+  L11: u0 = 2*x - 2*y - 3*z, left multiplication; D_n over Q = [3, 6, 10, 14, 16, 16, 15, 13, 10, 6, 2]
+    u0^7 = 0 and u0^6 != 0 exactly: True; coker series [1, 2, 3, 4, 4, 2] (sum 16), dim A = 112 = 7 * 16  =>  A free of rank 16 over k[u0]/(u0^7): True
+    Lemma E: (A/Au0)_n = 0 for n >= 6 and u0^7 = 0 give A_n = 0 for n >= 12: the bound is attained (lifetime 11)
+    det R = -2*z*(2*x*y - 2*x*z + y**2 + 2*y*z - 2*z**2);  det L = -z*(x + y + z)*(2*x - 2*y - 3*z);  u0 divides det L: True
+  L10: u0 = x + z, right multiplication; D_n over Q = [3, 6, 10, 14, 16, 15, 13, 10, 6, 2]
+    u0^6 = 0 and u0^5 != 0 exactly: True; coker series [1, 2, 3, 4, 4, 2] (sum 16), dim A = 96 = 6 * 16  =>  A free of rank 16 over k[u0]/(u0^6): True
+    Lemma E: (A/Au0)_n = 0 for n >= 6 and u0^6 = 0 give A_n = 0 for n >= 11: the bound is attained (lifetime 10)
+    det R = -y*(x + y)*(x + z);  det L = y*(4*x*y - x*z + 4*y**2);  u0 divides det R: True
+
+=== family (9.12) over F_31: 400 random members per row (series exact over F_31; 'alive' = cap 20 sites / dim 60, not certified) ===
+  all parameters: 331 x [3, 6, 10, 14, 16, 12]; 44 x [3, 6, 10, 14, 16, 12, 2]; 11 x [3, 6, 10, 14, 16, 12, 1]; 11 x alive
+  c = d = 0: 297 x [3, 6, 10, 14, 16, 13, 10, 6, 2]; 53 x alive; 36 x [3, 6, 10, 14, 16, 14, 10, 6, 2]; 7 x [3, 6, 10, 14, 16, 15, 13, 10, 6, 2]
+  c = d = p = 0: 314 x [3, 6, 10, 14, 16, 14, 10, 6, 2]; 77 x alive; 9 x [3, 6, 10, 14, 16, 14, 11, 7, 3, 1]
+
+=== WP4 data: A/Az, A/zA and the (z)-adic filtration (ranks over F_p, p = 10007 unless stated) ===
+  S1: D = [3, 6, 10, 14, 16, 17, 17, 16, 14, 11, 7, 3, 1]
+    A/Az: [1, 2, 4, 6, 8, 10, 10, 11, 9, 7, 5, 2, 1, 0]   A/zA: [1, 2, 4, 6, 8, 9, 9, 9, 8, 7, 5, 3, 1, 0]   (Lemma E with u = z: lifetime <= top degree of A/Az + 1)
+    degree n -> {k: dim of (z)^k/(z)^(k+1)}: 1: {0: 2, 1: 1}; 2: {0: 2, 1: 4}; 3: {1: 8, 2: 2}; 4: {1: 5, 2: 9}; 5: {1: 1, 2: 13, 3: 2}; 6: {2: 8, 3: 9}; 7: {2: 3, 3: 13, 4: 1}; 8: {3: 11, 4: 5}; 9: {3: 3, 4: 11}; 10: {4: 8, 5: 3}; 11: {4: 1, 5: 6}; 12: {5: 2, 6: 1}; 13: {6: 1}
+  L11: D = [3, 6, 10, 14, 16, 16, 15, 13, 10, 6, 2]
+    A/Az: [1, 2, 4, 6, 8, 8, 8, 7, 6, 4, 2, 0]   A/zA: [1, 2, 4, 6, 8, 8, 8, 7, 6, 4, 2, 0]   (Lemma E with u = z: lifetime <= top degree of A/Az + 1)
+    degree n -> {k: dim of (z)^k/(z)^(k+1)}: 1: {0: 2, 1: 1}; 2: {0: 2, 1: 4}; 3: {1: 8, 2: 2}; 4: {1: 4, 2: 10}; 5: {2: 12, 3: 4}; 6: {2: 3, 3: 13}; 7: {3: 10, 4: 5}; 8: {3: 2, 4: 11}; 9: {4: 6, 5: 4}; 10: {5: 6}; 11: {6: 2}
+  S2 (p = 13): D = [3, 6, 10, 14, 16, 12, 7, 6, 5, 4, 3, 2, 1]
+    A/Az: [1, 2, 4, 6, 8, 8, 5, 4, 3, 3, 2, 1, 1, 0]   A/zA: [1, 2, 4, 6, 8, 8, 4, 4, 3, 3, 2, 2, 1, 0]   (Lemma E with u = z: lifetime <= top degree of A/Az + 1)
+    degree n -> {k: dim of (z)^k/(z)^(k+1)}: 1: {0: 2, 1: 1}; 2: {0: 2, 1: 4}; 3: {1: 8, 2: 2}; 4: {1: 4, 2: 10}; 5: {2: 12, 3: 4}; 6: {2: 3, 3: 9}; 7: {3: 7}; 8: {3: 3, 4: 3}; 9: {3: 1, 4: 4}; 10: {4: 3, 5: 1}; 11: {4: 1, 5: 2}; 12: {5: 2}; 13: {6: 1}
+  a random member: D = [3, 6, 10, 14, 16, 12]
+    A/Az: [1, 2, 4, 6, 8, 8, 4]   A/zA: [1, 2, 4, 6, 8, 8, 4]   (Lemma E with u = z: lifetime <= top degree of A/Az + 1)
+    degree n -> {k: dim of (z)^k/(z)^(k+1)}: 1: {0: 2, 1: 1}; 2: {0: 2, 1: 4}; 3: {1: 8, 2: 2}; 4: {1: 4, 2: 10}; 5: {2: 12, 3: 4}; 6: {3: 12}
+
+=== F_2: brute force, all 2-dim subspaces of forms mod zz: 10795 members (21 s) ===
+  finite-dimensional: 144 members, 2 distinct series; maximal lifetime 8
+    lifetime  6  x          96  [3, 6, 10, 14, 16, 12]
+    lifetime  8  x          48  [3, 6, 10, 14, 16, 12, 6, 2]
+  infinite-dimensional (certified): 10651  by certificate {'B': 7723, 'cycle': 2376, 'surj': 408, 'tail': 96, 'cycle/F_2^3': 48}
+  UNDECIDED (alive at the cap, no certificate): 0  
+  negative control: all certificates were run on 144 finite representatives; none fired
+  by (D_3, first degrees of B = A/(z), outcome), members with B finite only:
+    D_3 = 10, B = [2, 2, 0], fin: 96
+    D_3 = 10, B = [2, 2, 0], inf:cycle: 1080
+    D_3 = 10, B = [2, 2, 0], inf:cycle/F_2^3: 48
+    D_3 = 10, B = [2, 2, 0], inf:surj: 216
+    D_3 = 10, B = [2, 2, 0], inf:tail: 96
+    D_3 = 10, B = [2, 2, 1], fin: 48
+    D_3 = 10, B = [2, 2, 1], inf:cycle: 1104
+    D_3 = 10, B = [2, 2, 1], inf:surj: 192
+    D_3 = 11, B = [2, 2, 1], inf:cycle: 192
+
+=== F_2: all 10795 members; 7723 have B infinite (not listed below), 3072 have B finite and are computed on 128 representatives: 3072 members (5 s) ===
+  finite-dimensional: 144 members, 2 distinct series; maximal lifetime 8
+    lifetime  6  x          96  [3, 6, 10, 14, 16, 12]
+    lifetime  8  x          48  [3, 6, 10, 14, 16, 12, 6, 2]
+  infinite-dimensional (certified): 2928  by certificate {'cycle': 2376, 'surj': 408, 'cycle/F_2^3': 48, 'tail': 96}
+  UNDECIDED (alive at the cap, no certificate): 0  
+  negative control: all certificates were run on 6 finite representatives; none fired
+  by (D_3, first degrees of B = A/(z), outcome), members with B finite only:
+    D_3 = 10, B = [2, 2, 0], fin: 96
+    D_3 = 10, B = [2, 2, 0], inf:cycle: 1080
+    D_3 = 10, B = [2, 2, 0], inf:cycle/F_2^3: 48
+    D_3 = 10, B = [2, 2, 0], inf:surj: 216
+    D_3 = 10, B = [2, 2, 0], inf:tail: 96
+    D_3 = 10, B = [2, 2, 1], fin: 48
+    D_3 = 10, B = [2, 2, 1], inf:cycle: 1104
+    D_3 = 10, B = [2, 2, 1], inf:surj: 192
+    D_3 = 11, B = [2, 2, 1], inf:cycle: 192
+
+F_2: brute force and reduced enumeration agree (finite series with multiplicities, number of B-infinite members)
+
+=== F_3: all 896260 members; 423868 have B infinite (not listed below), 472392 have B finite and are computed on 1825 representatives: 472392 members (57 s) ===
+  finite-dimensional: 158976 members, 21 distinct series; maximal lifetime 11
+    lifetime  6  x       67392  [3, 6, 10, 14, 16, 12]
+    lifetime  7  x       12960  [3, 6, 10, 14, 16, 12, 1]
+    lifetime  7  x       23328  [3, 6, 10, 14, 16, 12, 2]
+    lifetime  7  x        8640  [3, 6, 10, 14, 16, 12, 3]
+    lifetime  7  x        5184  [3, 6, 10, 14, 16, 12, 4]
+    lifetime  8  x        4320  [3, 6, 10, 14, 16, 12, 2, 1]
+    lifetime  8  x        4320  [3, 6, 10, 14, 16, 12, 3, 1]
+    lifetime  8  x         864  [3, 6, 10, 14, 16, 12, 4, 1]
+    lifetime  8  x        1728  [3, 6, 10, 14, 16, 12, 5, 1]
+    lifetime  8  x       12960  [3, 6, 10, 14, 16, 12, 6, 2]
+    lifetime  8  x         864  [3, 6, 10, 14, 16, 13, 7, 3]
+    lifetime  9  x        2592  [3, 6, 10, 14, 16, 12, 3, 2, 1]
+    lifetime  9  x         864  [3, 6, 10, 14, 16, 12, 4, 2, 1]
+    lifetime  9  x         864  [3, 6, 10, 14, 16, 12, 6, 2, 1]
+    lifetime  9  x         864  [3, 6, 10, 14, 16, 12, 7, 3, 1]
+    lifetime  9  x         864  [3, 6, 10, 14, 16, 13, 10, 6, 2]
+    lifetime  9  x        1728  [3, 6, 10, 14, 16, 14, 10, 6, 2]
+    lifetime 10  x        1728  [3, 6, 10, 14, 16, 14, 11, 7, 3, 1]
+    lifetime 10  x        1728  [3, 6, 10, 14, 16, 15, 12, 8, 4, 1]
+    lifetime 10  x        3456  [3, 6, 10, 14, 16, 15, 13, 10, 6, 2]   = [6] * c
+    lifetime 11  x        1728  [3, 6, 10, 14, 16, 16, 14, 11, 7, 3, 1]
+  infinite-dimensional (certified): 313416  by certificate {'cycle': 223560, 'surj': 56160, 'tail': 31104, 'cycle/F_3^3': 2592}
+  UNDECIDED (alive at the cap, no certificate): 0  
+  negative control: all certificates were run on 624 finite representatives; none fired
+  by (D_3, first degrees of B = A/(z), outcome), members with B finite only:
+    D_3 = 10, B = [2, 2, 0], fin: 110592
+    D_3 = 10, B = [2, 2, 0], inf:cycle: 135216
+    D_3 = 10, B = [2, 2, 0], inf:cycle/F_3^3: 1728
+    D_3 = 10, B = [2, 2, 0], inf:surj: 40608
+    D_3 = 10, B = [2, 2, 0], inf:tail: 26784
+    D_3 = 10, B = [2, 2, 1], fin: 48384
+    D_3 = 10, B = [2, 2, 1], inf:cycle: 82512
+    D_3 = 10, B = [2, 2, 1], inf:cycle/F_3^3: 864
+    D_3 = 10, B = [2, 2, 1], inf:surj: 15552
+    D_3 = 10, B = [2, 2, 1], inf:tail: 4320
+    D_3 = 11, B = [2, 2, 1], inf:cycle: 5832
+
+=== F_5: all 317886556 members; 83511556 have B infinite (not listed below), 234375000 have B finite and are computed on 35163 representatives: 234375000 members (57 s) ===
+  finite-dimensional: 153048000 members, 43 distinct series; maximal lifetime 13
+    lifetime  6  x    85272000  [3, 6, 10, 14, 16, 12]
+    lifetime  7  x    12588000  [3, 6, 10, 14, 16, 12, 1]
+    lifetime  7  x    23844000  [3, 6, 10, 14, 16, 12, 2]
+    lifetime  7  x     2928000  [3, 6, 10, 14, 16, 12, 3]
+    lifetime  7  x     4896000  [3, 6, 10, 14, 16, 12, 4]
+    lifetime  8  x     1584000  [3, 6, 10, 14, 16, 12, 2, 1]
+    lifetime  8  x     1656000  [3, 6, 10, 14, 16, 12, 3, 1]
+    lifetime  8  x     1248000  [3, 6, 10, 14, 16, 12, 4, 1]
+    lifetime  8  x      624000  [3, 6, 10, 14, 16, 12, 5, 1]
+    lifetime  8  x       72000  [3, 6, 10, 14, 16, 12, 5, 2]
+    lifetime  8  x     6576000  [3, 6, 10, 14, 16, 12, 6, 2]
+    lifetime  8  x       24000  [3, 6, 10, 14, 16, 12, 7, 2]
+    lifetime  8  x       24000  [3, 6, 10, 14, 16, 12, 7, 3]
+    lifetime  8  x       48000  [3, 6, 10, 14, 16, 13, 4, 2]
+    lifetime  8  x       48000  [3, 6, 10, 14, 16, 13, 7, 2]
+    lifetime  8  x       48000  [3, 6, 10, 14, 16, 13, 7, 3]
+    lifetime  8  x      576000  [3, 6, 10, 14, 16, 14, 8, 2]
+    lifetime  9  x     1752000  [3, 6, 10, 14, 16, 12, 3, 2, 1]
+    lifetime  9  x      804000  [3, 6, 10, 14, 16, 12, 4, 2, 1]
+    lifetime  9  x       72000  [3, 6, 10, 14, 16, 12, 5, 2, 1]
+    lifetime  9  x      108000  [3, 6, 10, 14, 16, 12, 5, 3, 1]
+    lifetime  9  x       24000  [3, 6, 10, 14, 16, 12, 6, 2, 1]
+    lifetime  9  x       96000  [3, 6, 10, 14, 16, 12, 6, 3, 1]
+    lifetime  9  x       96000  [3, 6, 10, 14, 16, 12, 7, 3, 1]
+    lifetime  9  x       48000  [3, 6, 10, 14, 16, 12, 8, 4, 1]
+    lifetime  9  x       24000  [3, 6, 10, 14, 16, 13, 8, 3, 1]
+    lifetime  9  x     1992000  [3, 6, 10, 14, 16, 13, 10, 6, 2]
+    lifetime  9  x       24000  [3, 6, 10, 14, 16, 14, 9, 4, 1]
+    lifetime  9  x     1944000  [3, 6, 10, 14, 16, 14, 10, 6, 2]
+    lifetime 10  x      168000  [3, 6, 10, 14, 16, 12, 4, 3, 2, 1]
+    lifetime 10  x      120000  [3, 6, 10, 14, 16, 12, 5, 3, 2, 1]
+    lifetime 10  x       24000  [3, 6, 10, 14, 16, 12, 7, 4, 2, 1]
+    lifetime 10  x       72000  [3, 6, 10, 14, 16, 12, 7, 5, 3, 1]
+    lifetime 10  x      360000  [3, 6, 10, 14, 16, 14, 11, 7, 3, 1]
+    lifetime 10  x      384000  [3, 6, 10, 14, 16, 15, 12, 8, 4, 1]
+    lifetime 10  x     1608000  [3, 6, 10, 14, 16, 15, 13, 10, 6, 2]   = [6] * c
+    lifetime 10  x      216000  [3, 6, 10, 14, 16, 16, 13, 10, 6, 2]
+    lifetime 11  x      192000  [3, 6, 10, 14, 16, 12, 5, 4, 3, 2, 1]
+    lifetime 11  x       24000  [3, 6, 10, 14, 16, 12, 6, 4, 3, 2, 1]
+    lifetime 11  x       24000  [3, 6, 10, 14, 16, 12, 9, 7, 5, 3, 1]
+    lifetime 11  x       72000  [3, 6, 10, 14, 16, 16, 14, 11, 7, 3, 1]
+    lifetime 11  x      480000  [3, 6, 10, 14, 16, 16, 15, 13, 10, 6, 2]   = [7] * c
+    lifetime 13  x      264000  [3, 6, 10, 14, 16, 17, 17, 16, 14, 11, 7, 3, 1]   = [8] * c
+  infinite-dimensional (certified): 81327000  by certificate {'cycle': 46479000, 'surj': 14256000, 'tail': 20400000, 'cycle/F_5^3': 192000}
+  UNDECIDED (alive at the cap, no certificate): 0  
+  negative control: all certificates were run on 2326 finite representatives; none fired
+  by (D_3, first degrees of B = A/(z), outcome), members with B finite only:
+    D_3 = 10, B = [2, 2, 0], fin: 124200000
+    D_3 = 10, B = [2, 2, 0], inf:cycle: 33828000
+    D_3 = 10, B = [2, 2, 0], inf:cycle/F_5^3: 192000
+    D_3 = 10, B = [2, 2, 0], inf:surj: 11424000
+    D_3 = 10, B = [2, 2, 0], inf:tail: 17856000
+    D_3 = 10, B = [2, 2, 1], fin: 28848000
+    D_3 = 10, B = [2, 2, 1], inf:cycle: 12276000
+    D_3 = 10, B = [2, 2, 1], inf:surj: 2832000
+    D_3 = 10, B = [2, 2, 1], inf:tail: 2544000
+    D_3 = 11, B = [2, 2, 1], inf:cycle: 375000
+
+DEFAULT RUN COMPLETE
+python3 z2_family.py  722.81s user 69.17s system 537% cpu 2:27.21 total
+
+##### python z2_family.py brute 3
+
+=== F_3: brute force, all 2-dim subspaces of forms mod zz: 896260 members (1488 s) ===
+  finite-dimensional: 158976 members, 21 distinct series; maximal lifetime 11
+    lifetime  6  x       67392  [3, 6, 10, 14, 16, 12]
+    lifetime  7  x       12960  [3, 6, 10, 14, 16, 12, 1]
+    lifetime  7  x       23328  [3, 6, 10, 14, 16, 12, 2]
+    lifetime  7  x        8640  [3, 6, 10, 14, 16, 12, 3]
+    lifetime  7  x        5184  [3, 6, 10, 14, 16, 12, 4]
+    lifetime  8  x        4320  [3, 6, 10, 14, 16, 12, 2, 1]
+    lifetime  8  x        4320  [3, 6, 10, 14, 16, 12, 3, 1]
+    lifetime  8  x         864  [3, 6, 10, 14, 16, 12, 4, 1]
+    lifetime  8  x        1728  [3, 6, 10, 14, 16, 12, 5, 1]
+    lifetime  8  x       12960  [3, 6, 10, 14, 16, 12, 6, 2]
+    lifetime  8  x         864  [3, 6, 10, 14, 16, 13, 7, 3]
+    lifetime  9  x        2592  [3, 6, 10, 14, 16, 12, 3, 2, 1]
+    lifetime  9  x         864  [3, 6, 10, 14, 16, 12, 4, 2, 1]
+    lifetime  9  x         864  [3, 6, 10, 14, 16, 12, 6, 2, 1]
+    lifetime  9  x         864  [3, 6, 10, 14, 16, 12, 7, 3, 1]
+    lifetime  9  x         864  [3, 6, 10, 14, 16, 13, 10, 6, 2]
+    lifetime  9  x        1728  [3, 6, 10, 14, 16, 14, 10, 6, 2]
+    lifetime 10  x        1728  [3, 6, 10, 14, 16, 14, 11, 7, 3, 1]
+    lifetime 10  x        1728  [3, 6, 10, 14, 16, 15, 12, 8, 4, 1]
+    lifetime 10  x        3456  [3, 6, 10, 14, 16, 15, 13, 10, 6, 2]   = [6] * c
+    lifetime 11  x        1728  [3, 6, 10, 14, 16, 16, 14, 11, 7, 3, 1]
+  infinite-dimensional (certified): 737284  by certificate {'B': 423868, 'cycle': 223560, 'surj': 56160, 'tail': 31104, 'cycle/F_3^3': 2592}
+  UNDECIDED (alive at the cap, no certificate): 0  
+  by (D_3, first degrees of B = A/(z), outcome), members with B finite only:
+    D_3 = 10, B = [2, 2, 0], fin: 110592
+    D_3 = 10, B = [2, 2, 0], inf:cycle: 135216
+    D_3 = 10, B = [2, 2, 0], inf:cycle/F_3^3: 1728
+    D_3 = 10, B = [2, 2, 0], inf:surj: 40608
+    D_3 = 10, B = [2, 2, 0], inf:tail: 26784
+    D_3 = 10, B = [2, 2, 1], fin: 48384
+    D_3 = 10, B = [2, 2, 1], inf:cycle: 82512
+    D_3 = 10, B = [2, 2, 1], inf:cycle/F_3^3: 864
+    D_3 = 10, B = [2, 2, 1], inf:surj: 15552
+    D_3 = 10, B = [2, 2, 1], inf:tail: 4320
+    D_3 = 11, B = [2, 2, 1], inf:cycle: 5832
+
+=== F_3: all 896260 members; 423868 have B infinite (not listed below), 472392 have B finite and are computed on 1825 representatives: 472392 members (7 s) ===
+  finite-dimensional: 158976 members, 21 distinct series; maximal lifetime 11
+    lifetime  6  x       67392  [3, 6, 10, 14, 16, 12]
+    lifetime  7  x       12960  [3, 6, 10, 14, 16, 12, 1]
+    lifetime  7  x       23328  [3, 6, 10, 14, 16, 12, 2]
+    lifetime  7  x        8640  [3, 6, 10, 14, 16, 12, 3]
+    lifetime  7  x        5184  [3, 6, 10, 14, 16, 12, 4]
+    lifetime  8  x        4320  [3, 6, 10, 14, 16, 12, 2, 1]
+    lifetime  8  x        4320  [3, 6, 10, 14, 16, 12, 3, 1]
+    lifetime  8  x         864  [3, 6, 10, 14, 16, 12, 4, 1]
+    lifetime  8  x        1728  [3, 6, 10, 14, 16, 12, 5, 1]
+    lifetime  8  x       12960  [3, 6, 10, 14, 16, 12, 6, 2]
+    lifetime  8  x         864  [3, 6, 10, 14, 16, 13, 7, 3]
+    lifetime  9  x        2592  [3, 6, 10, 14, 16, 12, 3, 2, 1]
+    lifetime  9  x         864  [3, 6, 10, 14, 16, 12, 4, 2, 1]
+    lifetime  9  x         864  [3, 6, 10, 14, 16, 12, 6, 2, 1]
+    lifetime  9  x         864  [3, 6, 10, 14, 16, 12, 7, 3, 1]
+    lifetime  9  x         864  [3, 6, 10, 14, 16, 13, 10, 6, 2]
+    lifetime  9  x        1728  [3, 6, 10, 14, 16, 14, 10, 6, 2]
+    lifetime 10  x        1728  [3, 6, 10, 14, 16, 14, 11, 7, 3, 1]
+    lifetime 10  x        1728  [3, 6, 10, 14, 16, 15, 12, 8, 4, 1]
+    lifetime 10  x        3456  [3, 6, 10, 14, 16, 15, 13, 10, 6, 2]   = [6] * c
+    lifetime 11  x        1728  [3, 6, 10, 14, 16, 16, 14, 11, 7, 3, 1]
+  infinite-dimensional (certified): 313416  by certificate {'cycle': 223560, 'surj': 56160, 'tail': 31104, 'cycle/F_3^3': 2592}
+  UNDECIDED (alive at the cap, no certificate): 0  
+  by (D_3, first degrees of B = A/(z), outcome), members with B finite only:
+    D_3 = 10, B = [2, 2, 0], fin: 110592
+    D_3 = 10, B = [2, 2, 0], inf:cycle: 135216
+    D_3 = 10, B = [2, 2, 0], inf:cycle/F_3^3: 1728
+    D_3 = 10, B = [2, 2, 0], inf:surj: 40608
+    D_3 = 10, B = [2, 2, 0], inf:tail: 26784
+    D_3 = 10, B = [2, 2, 1], fin: 48384
+    D_3 = 10, B = [2, 2, 1], inf:cycle: 82512
+    D_3 = 10, B = [2, 2, 1], inf:cycle/F_3^3: 864
+    D_3 = 10, B = [2, 2, 1], inf:surj: 15552
+    D_3 = 10, B = [2, 2, 1], inf:tail: 4320
+    D_3 = 11, B = [2, 2, 1], inf:cycle: 5832
+
+F_3: brute force and reduced enumeration agree (finite series with multiplicities, number of B-infinite members): True
+python3 z2_family.py brute 3  8139.07s user 672.22s system 589% cpu 24:54.77 total
+
+##### python z2_family.py census 7
+
+=== F_7: all 16484565700 members; 2925753748 have B infinite (not listed below), 13558811952 have B finite and are computed on 254917 representatives: 13558811952 members (122 s) ===
+  finite-dimensional: 10532448864 members, 52 distinct series; maximal lifetime 13
+    lifetime  6  x  6850275264  [3, 6, 10, 14, 16, 12]
+    lifetime  7  x   786715776  [3, 6, 10, 14, 16, 12, 1]
+    lifetime  7  x  1502899776  [3, 6, 10, 14, 16, 12, 2]
+    lifetime  7  x   142347744  [3, 6, 10, 14, 16, 12, 3]
+    lifetime  7  x   245379456  [3, 6, 10, 14, 16, 12, 4]
+    lifetime  8  x    94239936  [3, 6, 10, 14, 16, 12, 2, 1]
+    lifetime  8  x    73100160  [3, 6, 10, 14, 16, 12, 3, 1]
+    lifetime  8  x    61443648  [3, 6, 10, 14, 16, 12, 4, 1]
+    lifetime  8  x     2963520  [3, 6, 10, 14, 16, 12, 4, 2]
+    lifetime  8  x    23115456  [3, 6, 10, 14, 16, 12, 5, 1]
+    lifetime  8  x      987840  [3, 6, 10, 14, 16, 12, 5, 2]
+    lifetime  8  x   271853568  [3, 6, 10, 14, 16, 12, 6, 2]
+    lifetime  8  x     2370816  [3, 6, 10, 14, 16, 12, 7, 2]
+    lifetime  8  x      592704  [3, 6, 10, 14, 16, 12, 7, 3]
+    lifetime  8  x      790272  [3, 6, 10, 14, 16, 13, 4, 2]
+    lifetime  8  x      197568  [3, 6, 10, 14, 16, 13, 5, 1]
+    lifetime  8  x      987840  [3, 6, 10, 14, 16, 13, 6, 2]
+    lifetime  8  x     3556224  [3, 6, 10, 14, 16, 13, 7, 2]
+    lifetime  8  x     1778112  [3, 6, 10, 14, 16, 13, 7, 3]
+    lifetime  8  x      197568  [3, 6, 10, 14, 16, 13, 8, 3]
+    lifetime  8  x    23708160  [3, 6, 10, 14, 16, 14, 8, 2]
+    lifetime  9  x    81694368  [3, 6, 10, 14, 16, 12, 3, 2, 1]
+    lifetime  9  x    24794784  [3, 6, 10, 14, 16, 12, 4, 2, 1]
+    lifetime  9  x     1778112  [3, 6, 10, 14, 16, 12, 5, 2, 1]
+    lifetime  9  x     2272032  [3, 6, 10, 14, 16, 12, 5, 3, 1]
+    lifetime  9  x     1185408  [3, 6, 10, 14, 16, 12, 6, 2, 1]
+    lifetime  9  x     2370816  [3, 6, 10, 14, 16, 12, 6, 3, 1]
+    lifetime  9  x     2963520  [3, 6, 10, 14, 16, 12, 7, 3, 1]
+    lifetime  9  x      395136  [3, 6, 10, 14, 16, 12, 8, 4, 1]
+    lifetime  9  x       98784  [3, 6, 10, 14, 16, 13, 5, 2, 1]
+    lifetime  9  x      197568  [3, 6, 10, 14, 16, 13, 6, 3, 1]
+    lifetime  9  x      790272  [3, 6, 10, 14, 16, 13, 7, 3, 1]
+    lifetime  9  x   112021056  [3, 6, 10, 14, 16, 13, 10, 6, 2]
+    lifetime  9  x    78236928  [3, 6, 10, 14, 16, 14, 10, 6, 2]
+    lifetime  9  x      395136  [3, 6, 10, 14, 16, 14, 11, 7, 3]
+    lifetime 10  x     7310016  [3, 6, 10, 14, 16, 12, 4, 3, 2, 1]
+    lifetime 10  x     4346496  [3, 6, 10, 14, 16, 12, 5, 3, 2, 1]
+    lifetime 10  x      987840  [3, 6, 10, 14, 16, 12, 6, 3, 2, 1]
+    lifetime 10  x      197568  [3, 6, 10, 14, 16, 12, 6, 4, 2, 1]
+    lifetime 10  x      395136  [3, 6, 10, 14, 16, 12, 7, 4, 2, 1]
+    lifetime 10  x      790272  [3, 6, 10, 14, 16, 12, 7, 5, 3, 1]
+    lifetime 10  x      197568  [3, 6, 10, 14, 16, 14, 10, 6, 3, 1]
+    lifetime 10  x    13039488  [3, 6, 10, 14, 16, 14, 11, 7, 3, 1]
+    lifetime 10  x     7112448  [3, 6, 10, 14, 16, 15, 12, 8, 4, 1]
+    lifetime 10  x    55911744  [3, 6, 10, 14, 16, 15, 13, 10, 6, 2]   = [6] * c
+    lifetime 10  x     2963520  [3, 6, 10, 14, 16, 16, 13, 10, 6, 2]
+    lifetime 11  x    12249216  [3, 6, 10, 14, 16, 12, 5, 4, 3, 2, 1]
+    lifetime 11  x      790272  [3, 6, 10, 14, 16, 12, 6, 4, 3, 2, 1]
+    lifetime 11  x      197568  [3, 6, 10, 14, 16, 12, 9, 7, 5, 3, 1]
+    lifetime 11  x     2963520  [3, 6, 10, 14, 16, 16, 14, 11, 7, 3, 1]
+    lifetime 11  x    17781120  [3, 6, 10, 14, 16, 16, 15, 13, 10, 6, 2]   = [7] * c
+    lifetime 13  x     6519744  [3, 6, 10, 14, 16, 17, 17, 16, 14, 11, 7, 3, 1]   = [8] * c
+  infinite-dimensional (certified): 3026363088  by certificate {'tail': 1130582880, 'cycle': 1427741616, 'surj': 465667776, 'cycle/F_7^3': 2370816}
+  UNDECIDED (alive at the cap, no certificate): 0  
+  by (D_3, first degrees of B = A/(z), outcome), members with B finite only:
+    D_3 = 10, B = [2, 2, 0], fin: 9088226784
+    D_3 = 10, B = [2, 2, 0], inf:cycle: 1129298688
+    D_3 = 10, B = [2, 2, 0], inf:cycle/F_7^3: 1580544
+    D_3 = 10, B = [2, 2, 0], inf:surj: 388912608
+    D_3 = 10, B = [2, 2, 0], inf:tail: 1013820192
+    D_3 = 10, B = [2, 2, 1], fin: 1444222080
+    D_3 = 10, B = [2, 2, 1], inf:cycle: 292795776
+    D_3 = 10, B = [2, 2, 1], inf:cycle/F_7^3: 790272
+    D_3 = 10, B = [2, 2, 1], inf:surj: 76755168
+    D_3 = 10, B = [2, 2, 1], inf:tail: 116762688
+    D_3 = 11, B = [2, 2, 1], inf:cycle: 5647152
+python3 z2_family.py census 7  909.79s user 35.12s system 770% cpu 2:02.62 total
+
+##### python z2_family.py lines 5
+
+=== F_5: representatives with a finite series of lifetime >= 9 ===
+  count  (lifetime, series from D_6 on, rank of the conic of det R, of det L[, number of free u on the right, on the left])
+     28  (10, '[12, 4, 3, 2, 1]', 3, 3)
+      8  (10, '[12, 5, 3, 2, 1]', 2, 2)
+      6  (10, '[12, 5, 3, 2, 1]', 2, 3)
+      6  (10, '[12, 5, 3, 2, 1]', 3, 2)
+      4  (10, '[12, 7, 4, 2, 1]', 3, 3)
+      6  (10, '[12, 7, 5, 3, 1]', 3, 3)
+     36  (10, '[14, 11, 7, 3, 1]', 2, 2)
+      2  (10, '[14, 11, 7, 3, 1]', 2, 3)
+      2  (10, '[14, 11, 7, 3, 1]', 3, 2)
+     24  (10, '[15, 12, 8, 4, 1]', 2, 2)
+     18  (10, '[15, 12, 8, 4, 1]', 2, 3)
+     18  (10, '[15, 12, 8, 4, 1]', 3, 2)
+      9  (10, '[16, 13, 10, 6, 2]', 2, 3)
+      9  (10, '[16, 13, 10, 6, 2]', 3, 2)
+     18  (10, '[6]*c', 2, 2, 0, 1)
+     18  (10, '[6]*c', 2, 2, 1, 0)
+     80  (10, '[6]*c', 2, 3, 1, 0)
+     80  (10, '[6]*c', 3, 2, 0, 1)
+     30  (11, '[12, 5, 4, 3, 2, 1]', 3, 3)
+      2  (11, '[12, 6, 4, 3, 2, 1]', 3, 3)
+      4  (11, '[12, 9, 7, 5, 3, 1]', 3, 3)
+      6  (11, '[16, 14, 11, 7, 3, 1]', 2, 2)
+     34  (11, '[7]*c', 2, 3, 1, 0)
+     34  (11, '[7]*c', 3, 2, 0, 1)
+     22  (13, '[8]*c', 2, 3, 1, 0)
+     22  (13, '[8]*c', 3, 2, 0, 1)
+    260  (9, '[12, 3, 2, 1]', 3, 3)
+     35  (9, '[12, 4, 2, 1]', 2, 3)
+     35  (9, '[12, 4, 2, 1]', 3, 2)
+     44  (9, '[12, 4, 2, 1]', 3, 3)
+      4  (9, '[12, 5, 2, 1]', 2, 3)
+      4  (9, '[12, 5, 2, 1]', 3, 2)
+      4  (9, '[12, 5, 2, 1]', 3, 3)
+      4  (9, '[12, 5, 3, 1]', 2, 2)
+     14  (9, '[12, 5, 3, 1]', 3, 3)
+      4  (9, '[12, 6, 2, 1]', 2, 2)
+     16  (9, '[12, 6, 3, 1]', 3, 3)
+      8  (9, '[12, 7, 3, 1]', 2, 2)
+      4  (9, '[12, 8, 4, 1]', 2, 2)
+     40  (9, '[13, 10, 6, 2]', 2, 2)
+    127  (9, '[13, 10, 6, 2]', 2, 3)
+    127  (9, '[13, 10, 6, 2]', 3, 2)
+      4  (9, '[13, 8, 3, 1]', 2, 2)
+    120  (9, '[14, 10, 6, 2]', 2, 2)
+     94  (9, '[14, 10, 6, 2]', 2, 3)
+     94  (9, '[14, 10, 6, 2]', 3, 2)
+      4  (9, '[14, 9, 4, 1]', 2, 2)
+python3 z2_family.py lines 5  99.38s user 1.28s system 730% cpu 13.776 total
+
+##### Z2_DEADLINE=5400 python z2_family.py census 11   (run in this session before the [m] tag was added to the report; same census code; tags added afterwards)
+
+=== F_11: all 3481039946308 members; 368548994188 have B infinite (not listed below), 3112490952120 have B finite and are computed on 3720297 representatives: 3112490952120 members (2490 s) ===
+  finite-dimensional: 2725478052000 members, 58 distinct series; maximal lifetime 13
+    lifetime  6  x 2068603996800  [3, 6, 10, 14, 16, 12]
+    lifetime  7  x 157274686800  [3, 6, 10, 14, 16, 12, 1]
+    lifetime  7  x 310064436000  [3, 6, 10, 14, 16, 12, 2]
+    lifetime  7  x 24862015200  [3, 6, 10, 14, 16, 12, 3]
+    lifetime  7  x 36007276800  [3, 6, 10, 14, 16, 12, 4]
+    lifetime  8  x 18650504400  [3, 6, 10, 14, 16, 12, 2, 1]
+    lifetime  8  x 9105637200  [3, 6, 10, 14, 16, 12, 3, 1]
+    lifetime  8  x 6842404800  [3, 6, 10, 14, 16, 12, 4, 1]
+    lifetime  8  x 290690400  [3, 6, 10, 14, 16, 12, 4, 2]
+    lifetime  8  x 2137053600  [3, 6, 10, 14, 16, 12, 5, 1]
+    lifetime  8  x 83054400  [3, 6, 10, 14, 16, 12, 5, 2]
+    lifetime  8  x  3194400  [3, 6, 10, 14, 16, 12, 6, 1]
+    lifetime  8  x 33796752000  [3, 6, 10, 14, 16, 12, 6, 2]
+    lifetime  8  x 175692000  [3, 6, 10, 14, 16, 12, 7, 2]
+    lifetime  8  x 31944000  [3, 6, 10, 14, 16, 12, 7, 3]
+    lifetime  8  x  6388800  [3, 6, 10, 14, 16, 13, 5, 1]
+    lifetime  8  x  3194400  [3, 6, 10, 14, 16, 13, 6, 1]
+    lifetime  8  x 19166400  [3, 6, 10, 14, 16, 13, 6, 2]
+    lifetime  8  x 169303200  [3, 6, 10, 14, 16, 13, 7, 2]
+    lifetime  8  x 47916000  [3, 6, 10, 14, 16, 13, 7, 3]
+    lifetime  8  x 2299968000  [3, 6, 10, 14, 16, 14, 8, 2]
+    lifetime  9  x 12180247200  [3, 6, 10, 14, 16, 12, 3, 2, 1]
+    lifetime  9  x 2411772000  [3, 6, 10, 14, 16, 12, 4, 2, 1]
+    lifetime  9  x 99026400  [3, 6, 10, 14, 16, 12, 5, 2, 1]
+    lifetime  9  x 255552000  [3, 6, 10, 14, 16, 12, 5, 3, 1]
+    lifetime  9  x 83054400  [3, 6, 10, 14, 16, 12, 6, 2, 1]
+    lifetime  9  x 169303200  [3, 6, 10, 14, 16, 12, 6, 3, 1]
+    lifetime  9  x 204441600  [3, 6, 10, 14, 16, 12, 7, 3, 1]
+    lifetime  9  x  9583200  [3, 6, 10, 14, 16, 12, 8, 4, 1]
+    lifetime  9  x  7986000  [3, 6, 10, 14, 16, 13, 6, 3, 1]
+    lifetime  9  x 83054400  [3, 6, 10, 14, 16, 13, 7, 3, 1]
+    lifetime  9  x 15972000  [3, 6, 10, 14, 16, 13, 8, 3, 1]
+    lifetime  9  x 19466673600  [3, 6, 10, 14, 16, 13, 10, 6, 2]
+    lifetime  9  x 19166400  [3, 6, 10, 14, 16, 14, 9, 4, 1]
+    lifetime  9  x 8030721600  [3, 6, 10, 14, 16, 14, 10, 6, 2]
+    lifetime  9  x  9583200  [3, 6, 10, 14, 16, 14, 11, 7, 3]
+    lifetime 10  x 1066929600  [3, 6, 10, 14, 16, 12, 4, 3, 2, 1]
+    lifetime 10  x 491937600  [3, 6, 10, 14, 16, 12, 5, 3, 2, 1]
+    lifetime 10  x 35138400  [3, 6, 10, 14, 16, 12, 6, 3, 2, 1]
+    lifetime 10  x 15972000  [3, 6, 10, 14, 16, 12, 6, 4, 2, 1]
+    lifetime 10  x  6388800  [3, 6, 10, 14, 16, 12, 7, 4, 2, 1]
+    lifetime 10  x 38332800  [3, 6, 10, 14, 16, 12, 7, 5, 3, 1]
+    lifetime 10  x 824155200  [3, 6, 10, 14, 16, 14, 11, 7, 3, 1]
+    lifetime 10  x 338606400  [3, 6, 10, 14, 16, 15, 12, 8, 4, 1]
+    lifetime 10  x 4973680800  [3, 6, 10, 14, 16, 15, 13, 10, 6, 2]   = [6] * c
+    lifetime 10  x 258746400  [3, 6, 10, 14, 16, 16, 13, 10, 6, 2]
+    lifetime 11  x 1280954400  [3, 6, 10, 14, 16, 12, 5, 4, 3, 2, 1]
+    lifetime 11  x 47916000  [3, 6, 10, 14, 16, 12, 6, 4, 3, 2, 1]
+    lifetime 11  x  6388800  [3, 6, 10, 14, 16, 12, 7, 5, 3, 2, 1]
+    lifetime 11  x 12777600  [3, 6, 10, 14, 16, 12, 9, 7, 5, 3, 1]
+    lifetime 11  x 28749600  [3, 6, 10, 14, 16, 16, 14, 11, 7, 3, 1]
+    lifetime 11  x 1942195200  [3, 6, 10, 14, 16, 16, 15, 13, 10, 6, 2]   = [7] * c
+    lifetime 12  x 111804000  [3, 6, 10, 14, 16, 12, 6, 5, 4, 3, 2, 1]
+    lifetime 12  x  6388800  [3, 6, 10, 14, 16, 12, 7, 5, 4, 3, 2, 1]
+    lifetime 12  x  3194400  [3, 6, 10, 14, 16, 12, 8, 6, 4, 3, 2, 1]
+    lifetime 13  x 38332800  [3, 6, 10, 14, 16, 12, 7, 6, 5, 4, 3, 2, 1]
+    lifetime 13  x  3194400  [3, 6, 10, 14, 16, 13, 8, 6, 5, 4, 3, 2, 1]
+    lifetime 13  x 424855200  [3, 6, 10, 14, 16, 17, 17, 16, 14, 11, 7, 3, 1]   = [8] * c
+  infinite-dimensional (certified): 387012900120  by certificate {'cycle': 135442719720, 'surj': 46074428400, 'tail': 205367976000, 'cycle/F_11^3': 127776000}
+  UNDECIDED (alive at the cap, no certificate): 0  
+  by (D_3, first degrees of B = A/(z), outcome), members with B finite only:
+    D_3 = 10, B = [2, 2, 0], fin: 2482179770400
+    D_3 = 10, B = [2, 2, 0], inf:cycle: 116351228400
+    D_3 = 10, B = [2, 2, 0], inf:cycle/F_11^3: 127776000
+    D_3 = 10, B = [2, 2, 0], inf:surj: 40872348000
+    D_3 = 10, B = [2, 2, 0], inf:tail: 190006106400
+    D_3 = 10, B = [2, 2, 1], fin: 243298281600
+    D_3 = 10, B = [2, 2, 1], inf:cycle: 18878904000
+    D_3 = 10, B = [2, 2, 1], inf:surj: 5202080400
+    D_3 = 10, B = [2, 2, 1], inf:tail: 15361869600
+    D_3 = 11, B = [2, 2, 1], inf:cycle: 212587320
+
+##### python z2_family.py find 5 3,6,10,14,16,17,17,16,14,11,7,3,1
+
+F_5: series [3, 6, 10, 14, 16, 17, 17, 16, 14, 11, 7, 3, 1]: 44 representatives, 264000 members; first three (f, g in the coordinates xx,xy,xz,yx,yy,yz,zx,zy; R = span{zz, f, g}):
+    f = [1, 0, 0, 0, 1, 0, 0, 1], g = [0, 1, 0, 0, 1, 4, 2, 4]
+    f = [1, 0, 0, 0, 1, 0, 0, 1], g = [0, 1, 1, 0, 1, 1, 2, 3]
+    f = [1, 0, 0, 0, 1, 0, 1, 0], g = [0, 1, 2, 0, 1, 3, 1, 0]
+python3 z2_family.py find 5 3,6,10,14,16,17,17,16,14,11,7,3,1  78.83s user 1.05s system 461% cpu 17.296 total

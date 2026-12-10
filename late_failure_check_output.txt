@@ -1,0 +1,4 @@
+cyclic finite-type K_y x K_x of all types: 456 pairs, FF on 3x3: 270, of these not FF on 4x4: 0
+50 random path kernels span{a(x)b, b(x)c}: chain kernel dimensions 2, 1, 0 at 2, 3, 4 sites
+ALL CHECKS PASSED
+python3 late_failure_check.py  1.58s user 0.58s system 513% cpu 0.420 total

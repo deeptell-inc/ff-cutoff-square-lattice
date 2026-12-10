@@ -1,0 +1,27 @@
+prime p = 4194329,  instances = 6241,  mismatches = 0
+sector                     n  FF all L  FF(3x3) & not FF(4x4)
+all/all                    1         1                      0
+all/cross                 50        50                      0
+all/empty                  2         0                      0
+all/fin                   72        36                     12
+all/half                  12        12                      0
+all/mob                   20        20                      0
+cross/cross              625       385                      0
+cross/empty               50         0                      0
+cross/fin               1800       336                      0
+cross/half               300       108                      0
+cross/mob                500       248                      0
+empty/empty                1         0                      0
+empty/fin                 72         0                      0
+empty/half                12         0                      0
+empty/mob                 20         0                      0
+fin/fin                 1296       114                      0
+fin/half                 432        72                      0
+fin/mob                  720       144                     12
+half/half                 36        12                      0
+half/mob                 120        44                      0
+mob/mob                  100        62                      0
+FF(3x3) but not FF(4x4): 24 instances, e.g. [('all', 'two[e0>e1,e1>u]'), ('all', 'two[e0>e1,u>e0]'), ('all', 'two[e0>u,e1>e0]')]
+lower-bound instance, kernel dim at L=2,3,4: [2, 1, 0] | column chain 1x4: 0
+singlet-dimer instance, kernel dim at 2x2, 3x3: [1, 0]
+ALL CHECKS PASSED

@@ -1,0 +1,105 @@
+self-check: column super-sites, row super-sites, exact strip recursion agree with the full constraint matrix
+
+=== best example: T = 9, ranks (2, 4) ===
+rays of PATH9 (t = 2, 1/2, 3, 1/3, 0, -1/3, -3, -1/2, -2): [[1, 2, 4], [4, 2, 1], [1, 3, 9], [9, 3, 1], [1, 0, 0], [9, -3, 1], [1, -3, 9], [4, -2, 1], [1, -2, 4]]
+K_y rows (Hankel): [[1, 0, 0, 0, 0, 0, 0, 0, 0], [0, 1, 0, 1, 0, 0, 0, 0, 0], [0, 0, 1, 0, 1, 0, 1, 0, 0], [0, 0, 0, 0, 0, 1, 0, 1, 0], [0, 0, 0, 0, 0, 0, 0, 0, 1]]
+K_x = span of the 8 products of consecutive rays; exact rank 7
+    annihilator of K_x (2 forms): [[659, 2011, 102, -2011, -455, -1586, 102, 1586, 0], [-69, -225, -54, 225, -1625, 0, -54, 0, 1586]]
+    chains [exact]: c (x) c in K_x, c = [1, 1, -1] ; a (x) a in K_y, a = [1, 0, 0]
+    T = 9: witness 9 x 9 ok; 2 x n strip, n = 1.. : [5, 8, 7, 6, 5, 4, 3, 2, 1, 0]  [mod 4194329, 4194301; exact over Q]
+    cross-check, full squares mod both primes: 9 x n: [19, 8, 7, 6, 5, 4, 3, 2, 1]  10 x n: [21, 8, 7, 6, 5, 4, 3, 2, 1, 0]
+    cross-check without the recursion (explicit vectors, mod 4194329): 2 x 9 strip dim 1, 2 x 10 strip dim 0
+
+=== conic family: K_x = first n rays of PATH9 (+ c (x) c), K_y = K_Y[r_y]; witness = constant columns ===
+K_Y[3] = Hankel + (e01 - e10);  K_Y[2] = K_Y[3] + (e02 - e20);  K_Y[1] = annihilator of [0, 0, 1, 0, -2, 1, 1, -1, 0]
+K_Y[5], K_Y[6] = squares of the first 4, 3 rays (only those conic rays are allowed)
+    (r_x, r_y) = (2, 4): T = 9: witness 9 x 9 ok; 2 x n strip, n = 1.. : [5, 8, 7, 6, 5, 4, 3, 2, 1, 0]  [mod 4194329, 4194301; exact over Q]
+    (r_x, r_y) = (3, 4): T = 6: witness 6 x 6 ok; 2 x n strip, n = 1.. : [5, 5, 4, 3, 2, 1, 0]  [mod 4194329, 4194301; exact over Q]
+    (r_x, r_y) = (4, 4): T = 5: witness 5 x 5 ok; 2 x n strip, n = 1.. : [5, 4, 3, 2, 1, 0]  [mod 4194329, 4194301; exact over Q]
+    (r_x, r_y) = (5, 4): T = 4: witness 4 x 4 ok; 2 x n strip, n = 1.. : [5, 3, 2, 1, 0]  [mod 4194329, 4194301; exact over Q]
+    (r_x, r_y) = (6, 4): T = 3: witness 3 x 3 ok; 2 x n strip, n = 1.. : [5, 2, 1, 0]  [mod 4194329, 4194301; exact over Q]
+    (r_x, r_y) = (2, 3): T = 9: witness 9 x 9 ok; 2 x n strip, n = 1.. : [6, 9, 7, 6, 5, 4, 3, 2, 1, 0]  [mod 4194329, 4194301; exact over Q]
+    (r_x, r_y) = (3, 3): T = 6: witness 6 x 6 ok; 2 x n strip, n = 1.. : [6, 5, 4, 3, 2, 1, 0]  [mod 4194329, 4194301; exact over Q]
+    (r_x, r_y) = (4, 3): T = 5: witness 5 x 5 ok; 2 x n strip, n = 1.. : [6, 4, 3, 2, 1, 0]  [mod 4194329, 4194301; exact over Q]
+    (r_x, r_y) = (5, 3): T = 4: witness 4 x 4 ok; 2 x n strip, n = 1.. : [6, 3, 2, 1, 0]  [mod 4194329, 4194301; exact over Q]
+    (r_x, r_y) = (6, 3): T = 3: witness 3 x 3 ok; 2 x n strip, n = 1.. : [6, 2, 1, 0]  [mod 4194329, 4194301; exact over Q]
+    (r_x, r_y) = (2, 2): T = 9: witness 9 x 9 ok; 2 x n strip, n = 1.. : [7, 17, 7, 6, 5, 4, 3, 2, 1, 0]  [mod 4194329, 4194301; exact over Q]
+    (r_x, r_y) = (3, 2): T = 6: witness 6 x 6 ok; 2 x n strip, n = 1.. : [7, 5, 4, 3, 2, 1, 0]  [mod 4194329, 4194301; exact over Q]
+    (r_x, r_y) = (4, 2): T = 5: witness 5 x 5 ok; 2 x n strip, n = 1.. : [7, 4, 3, 2, 1, 0]  [mod 4194329, 4194301; exact over Q]
+    (r_x, r_y) = (5, 2): T = 4: witness 4 x 4 ok; 2 x n strip, n = 1.. : [7, 3, 2, 1, 0]  [mod 4194329, 4194301; exact over Q]
+    (r_x, r_y) = (6, 2): T = 3: witness 3 x 3 ok; 2 x n strip, n = 1.. : [7, 2, 1, 0]  [mod 4194329, 4194301; exact over Q]
+    (r_x, r_y) = (2, 1): T = 9: witness 9 x 9 ok; 2 x n strip, n = 1.. : [8, 32, 72, 72, 5, 4, 3, 2, 1, 0]  [mod 4194329, 4194301]
+    (r_x, r_y) = (3, 1): T = 6: witness 6 x 6 ok; 2 x n strip, n = 1.. : [8, 19, 4, 3, 2, 1, 0]  [mod 4194329, 4194301]
+    (r_x, r_y) = (4, 1): T = 5: witness 5 x 5 ok; 2 x n strip, n = 1.. : [8, 8, 3, 2, 1, 0]  [mod 4194329, 4194301]
+    (r_x, r_y) = (5, 1): T = 4: witness 4 x 4 ok; 2 x n strip, n = 1.. : [8, 3, 2, 1, 0]  [mod 4194329, 4194301]
+    (r_x, r_y) = (6, 1): T = 3: witness 3 x 3 ok; 2 x n strip, n = 1.. : [8, 2, 1, 0]  [mod 4194329, 4194301]
+    (r_x, r_y) = (2, 5): T = 4: witness 4 x 4 ok; 2 x n strip, n = 1.. : [4, 3, 2, 1, 0]  [mod 4194329, 4194301; exact over Q]
+    (r_x, r_y) = (3, 5): T = 4: witness 4 x 4 ok; 2 x n strip, n = 1.. : [4, 3, 2, 1, 0]  [mod 4194329, 4194301; exact over Q]
+    (r_x, r_y) = (4, 5): T = 4: witness 4 x 4 ok; 2 x n strip, n = 1.. : [4, 3, 2, 1, 0]  [mod 4194329, 4194301; exact over Q]
+    (r_x, r_y) = (5, 5): T = 4: witness 4 x 4 ok; 2 x n strip, n = 1.. : [4, 3, 2, 1, 0]  [mod 4194329, 4194301; exact over Q]
+    (r_x, r_y) = (6, 5): T = 3: witness 3 x 3 ok; 2 x n strip, n = 1.. : [4, 2, 1, 0]  [mod 4194329, 4194301; exact over Q]
+    (r_x, r_y) = (2, 6): T = 3: witness 3 x 3 ok; 2 x n strip, n = 1.. : [3, 2, 1, 0]  [mod 4194329, 4194301; exact over Q]
+    (r_x, r_y) = (3, 6): T = 3: witness 3 x 3 ok; 2 x n strip, n = 1.. : [3, 2, 1, 0]  [mod 4194329, 4194301; exact over Q]
+    (r_x, r_y) = (4, 6): T = 3: witness 3 x 3 ok; 2 x n strip, n = 1.. : [3, 2, 1, 0]  [mod 4194329, 4194301; exact over Q]
+    (r_x, r_y) = (5, 6): T = 3: witness 3 x 3 ok; 2 x n strip, n = 1.. : [3, 2, 1, 0]  [mod 4194329, 4194301; exact over Q]
+    (r_x, r_y) = (6, 6): T = 3: witness 3 x 3 ok; 2 x n strip, n = 1.. : [3, 2, 1, 0]  [mod 4194329, 4194301; exact over Q]
+
+=== four rays in general position (compressed classical 4-symbol tiling) ===
+    H = [(0, 1), (0, 3), (1, 0), (1, 1), (2, 2), (3, 0)]
+    V = [(0, 0), (0, 3), (1, 2), (2, 0), (2, 3), (3, 1)]
+    (r_x, r_y) = (3, 3): T = 4: witness 4 x 4 ok; n x 5 strip, n = 1.. : [33, 23, 14, 2, 0]  [mod 4194329, 4194301]
+
+=== best certified finite T per rank profile (rows r_x, columns r_y; transpose the lattice for r_x <-> r_y) ===
+          r_y=1   r_y=2   r_y=3   r_y=4   r_y=5   r_y=6   
+    r_x=2 9       9       9       9       4       3       
+    r_x=3 6       6       6       6       4       3       
+    r_x=4 5       5       5       5       4       3       
+    r_x=5 4       4       4       4       4       3       
+    r_x=6 3       3       3       3       3       3       
+
+=== notes ===
+exactness: chain cycles, product witnesses and ranks of K are exact integer checks.  "mod p1, p2": kernel
+    dimension over GF(p) at two primes where K_x, K_y keep their exact ranks; a 0 is a proof of kernel 0
+    over Q (hence C), nonzero values are upper bounds only.  "exact over Q": sympy integer null spaces.
+    Non-FF of the (T+1) x (T+1) square follows from the strip by restriction.  Nothing here is floating point.
+general: r_x + r_y <= 2 forces T = infinity (fill the lattice site by site: each new ray of C^3 meets at most
+    2 linear conditions), so (2, 1) is the smallest total rank that can have a finite T.
+r_x = 1: transpose the lattice (swap K_x, K_y), e.g. ranks (1, 2) also have T = 9.
+obstruction: in the conic family the witness has constant columns (valid at any height) and the 2-row strip
+    of width T+1 is frustrated, so Lx x Ly is FF iff Lx <= T or Ly = 1: both chains are FF at every length
+    and T is finite, but the frustration is a width threshold already visible on two rows (classical analogue:
+    path symbols + one loop symbol, d symbols give T = d-1; here 10 non-orthogonal rays sit in C^3).
+not proved: that the kernels equal the span of the product walks (observed: dims = number of walks), and
+    that 9 rays is the limit of the conic mechanism (Bezout heuristic).
+
+=== search log (throwaway drivers; kernel dimensions modulo the single prime 4194329; classical counts exhaustive) ===
+1. Non-orthogonal symbols, 4 rays e0, e1, e2, (1,1,1) (unique up to PGL3), K = span{a_i (x) a_j : allowed};
+   classical lifetimes from classical_d4.c (pairs mode), H reduced by S4 x transpose, both H and V cyclic.
+   a. <= 5 allowed pairs each: 189 H-classes x 6,366 V = 1,203,174 pairs; classical T: inf 503,263,
+      T=1 291,567, T=2 400,164, T=3 8,180, T>=4 none.  Quantum 4 x 4 kernel of the 8,180: zero for 7,689
+      (T = 3, dim K from (3,3) to (5,5)), nonzero for 491 (T >= 3, not resolved).
+   b. <= 8 allowed pairs each: 1,010 H-classes x 38,660 V = 39,046,600 pairs; classical T=4: 4,361, T=5: 34.
+      Quantum 5 x 5 kernel of the 166 T=4 pairs with <= 12 allowed pairs in total: zero for 57 (T = 4,
+      dim K (5,6), (5,7), (6,6) and transposes; H4, V4 above is one), nonzero for 109 (dims frozen at 2..10
+      or growing, not resolved).  Quantum 6 x 6 kernel of the 34 T=5 pairs: 12 computed, all nonzero (frozen
+      at 2 or growing), 22 skipped (both chain kernels > 40).  The classical d = 4 extremal instances do NOT
+      compress: 8 products of 4 rays span a hyperplane, which admits extra rays.  Best of this route: T = 4.
+2. Conic family, K_y = Hankel, K_x = products along a path of conic points:
+   - 6 random orders of the 8 points t in {0, 1, -1, 2, -2, 1/2, -1/2, inf} (7 products, rank 2): all give
+     L x n dims 2L+1, 8, 6, 5, 4, 3, 2, 1, 0, i.e. T = 8 (the 8th base point of the pencil is off the path).
+   - 9-ray paths symmetric under t -> -t: 3 orders tried, 2 give T = 9, 1 (t = 2, 1, 1/2, 1/3, 0, ...) has a
+     growing kernel.  240 symmetric orders (4 of the 5 values {1, 2, 1/2, 3, 1/3} in order, middle 0 or inf;
+     those with rank K_x = 7) examined exactly for a rational ray c off the conic with c (x) c in K_x:
+     10 have one; PATH9 is the first of them.
+   - K_y = Hankel + random sparse integer vectors, K_x = PATH9, 2 x 10 strip: +1 vector: kernel 0 for 22 of
+     24 (2 growing); +2 vectors: 0 for 25 of 36 (4 dependent draws, 2 frozen at 2, 5 growing); +3 vectors
+     (rank 1): 0 for 4 of 24 (6 dependent, 4 frozen at 2, 10 growing).
+   - rank-1 K_y = annihilator of w = (e02 + e20 - 2 e11) + a (e01 - e10) + b (e02 - e20) + c (e12 - e21),
+     a, b, c in {0, 1, -1, 2} (64 forms) and 4 purely antisymmetric w: for n = 3, 4, 5, 6 path rays all 64 give
+     kernel 0 on the 2 x (n+1) strip, the 4 antisymmetric ones stay alive (K_y contains every c (x) c);
+     for n = 9, 46 of 68 give kernel 0 on 2 x 10 (the conic form alone, a = b = c = 0, does not).
+3. Not searched: random or hill-climbing search over K without product structure; compressions with 5-7
+   rays; ranks 7 and 8; any mechanism beyond the 8-point limit of two (2,2)-forms.  T = 9 is therefore a
+   certified lower bound for the largest finite genuinely two-dimensional qutrit lifetime, not a maximum.
+
+ALL CERTIFICATES VERIFIED

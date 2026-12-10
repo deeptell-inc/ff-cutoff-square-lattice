@@ -1,0 +1,25 @@
+N = 8, p = 31: theta0 = [4, 2], det(Jacobian) = 24 mod p != 0
+   kernel dims mod p, n = 1.. : [3, 6, 9, 9, 5, 4, 3, 2, 1, 0]
+   => FF at 9 sites (product state), not FF at 10 sites:  L(3) >= 10
+N = 9, p = 31: theta0 = [20, 7, 23], det(Jacobian) = 5 mod p != 0
+   kernel dims mod p, n = 1.. : [3, 6, 9, 9, 6, 5, 4, 3, 2, 1, 0]
+   => FF at 10 sites (product state), not FF at 11 sites:  L(3) >= 11
+N = 10, p = 31: theta0 = [2, 2, 19, 18], det(Jacobian) = 28 mod p != 0
+   kernel dims mod p, n = 1.. : [3, 6, 9, 9, 7, 6, 5, 4, 3, 2, 1, 0]
+   => FF at 11 sites (product state), not FF at 12 sites:  L(3) >= 12
+z(x)z family, p = 13: theta0 = [9, 4, 12, 6, 10, 4, 8], det(Jacobian) = 8 mod p != 0
+   product path of 13 rays; kernel dims mod p, n = 1.. : [3, 6, 10, 14, 16, 12, 7, 6, 5, 4, 3, 2, 1, 0]
+   => FF at 13 sites (product state), not FF at 14 sites:  L(3) >= 14
+r = 3: exact kernel dimensions over Q, n = 1.. : [3, 6, 10, 14, 16, 17, 17, 16, 14, 11, 7, 3, 1, 0]
+r = 3: integer K, exact integer zero-energy vector on 13 sites (10752 nonzero entries, max |entry| 1830519000); kernel 0 at 14 sites  =>  lifetime exactly 13
+       Schmidt ranks of that vector across the cuts: [2, 3, 4, 3, 2, 1, 1, 1, 1, 1, 1, 1]
+       one-site support dimensions (lower bounds; 3 is exact): [2, 3, 3, 3, 3, 2, 1, 1, 1, 1, 1, 1, 1]  => a square lattice of this size forces h_y = 0
+r = 4: exact kernel dimensions over Q, n = 1.. : [3, 5, 6, 6, 5, 3, 1, 0]
+r = 4: integer K, exact integer zero-energy vector on 7 sites (32 nonzero entries, max |entry| 720); kernel 0 at 8 sites  =>  lifetime exactly 7
+       Schmidt ranks of that vector across the cuts: [1, 1, 1, 1, 2, 2]
+       one-site support dimensions (lower bounds; 3 is exact): [1, 1, 1, 1, 2, 3, 2]  => a square lattice of this size forces h_y = 0
+r = 5: exact kernel dimensions over Q, n = 1.. : [3, 4, 3, 2, 1, 0]
+r = 5: integer K, exact integer zero-energy vector on 5 sites (8 nonzero entries, max |entry| 2); kernel 0 at 6 sites  =>  lifetime exactly 5
+       Schmidt ranks of that vector across the cuts: [1, 1, 1, 1]
+       one-site support dimensions (lower bounds; 3 is exact): [1, 1, 1, 1, 1]
+ALL CERTIFICATES VERIFIED

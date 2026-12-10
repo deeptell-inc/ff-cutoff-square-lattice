@@ -1,0 +1,20 @@
+brute width / ambient / rank / nullity: 1 9 1 8
+brute width / ambient / rank / nullity: 2 81 49 32
+brute width / ambient / rank / nullity: 3 729 657 72
+width / recursion variables / rank / nullity: 2 64 32 32
+width / recursion variables / rank / nullity: 3 256 184 72
+width / recursion variables / rank / nullity: 4 576 480 96
+width / recursion variables / rank / nullity: 5 768 696 72
+width / recursion variables / rank / nullity: 6 576 524 52
+width / recursion variables / rank / nullity: 7 416 384 32
+width / recursion variables / rank / nullity: 8 256 236 20
+width / recursion variables / rank / nullity: 9 160 144 16
+width / recursion variables / rank / nullity: 10 128 114 14
+width / recursion variables / rank / nullity: 11 112 100 12
+width / recursion variables / rank / nullity: 12 96 86 10
+width / recursion variables / rank / nullity: 13 80 72 8
+width / recursion variables / rank / nullity: 14 64 58 6
+width / recursion variables / rank / nullity: 15 48 44 4
+width / recursion variables / rank / nullity: 16 32 30 2
+width / recursion variables / rank / nullity: 17 16 16 0
+strip: [8, 32, 72, 96, 72, 52, 32, 20, 16, 14, 12, 10, 8, 6, 4, 2, 0]
