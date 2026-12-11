@@ -46,7 +46,7 @@ assert "T = 3:           0           0        1536           0           0" in d
 assert "T = 2:           0        4416        7296           0       31932" in d3     # T = 2 occurs with both chains infinite
 print("width-16 and width-14 column conditions; classical d = 3: T <= 2 when both chains are infinite  -- OK")
 
-# Sec. VII: the example attaining the bound of 7 sites for four forbidden vectors, and the product state on 5 sites
+# Appendix C: the example attaining the bound of 7 sites for four forbidden vectors, and the product state on 5 sites
 sys_path = Path(__file__).resolve().parent.parent
 import sys  # noqa: E402
 sys.path.insert(0, str(sys_path))

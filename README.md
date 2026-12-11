@@ -28,7 +28,7 @@ Run every program from the directory that contains it. Several programs start wo
 | Classical cutoff for d = 4, all pairs, with and without the symmetry reduction, and the comparison with `classical_cutoff.py` on 28 000 random pairs | `classical_d4.c` | `cc -O2 -o classical_d4 classical_d4.c && ./classical_d4 4` | see the header of the file |
 | Qutrit chains: stored certificates, lifetime-13 example (Sec. V) | `qutrit_long_paths.py`, `qudit_chain_probe.py` | `python3 qutrit_long_paths.py` | under a minute |
 | Qutrit lattice examples (Sec. VI) | `qutrit_2d_probe.py`, `qutrit_2d_round2.py`, `qutrit_2d_round3.py`, `z2_family.py` | `python3 qutrit_2d_round3.py` | 1 to 4 minutes |
-| Census over the two-element field, allowed subspaces of dimension 4 (Sec. VII) | `upper_bound_r5.py` | `python3 upper_bound_r5.py` (`--quick` for self-checks) | see the header |
+| Census over the two-element field, allowed subspaces of dimension 4 (Appendix C) | `upper_bound_r5.py` | `python3 upper_bound_r5.py` (`--quick` for self-checks) | see the header |
 | Census over the two-element field, dimension 5 | `upper_bound_r4.py` | `python3 upper_bound_r4.py` | about 15 minutes with 8 workers |
 | Second, independently written computation of the two-row strip of the lattice example (Sec. VI) | `independent/independent_strip_rank.py` | `cd independent && python3 -I independent_strip_rank.py` | seconds |
 | Second, independently written census over the two-element field | `independent/binary_audit.py` | `cd independent && python3 -I binary_audit.py` | seconds |

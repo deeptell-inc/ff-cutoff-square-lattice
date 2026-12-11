@@ -41,9 +41,9 @@ unknowns theta are, in this order: theta_1 = b_6[1], theta_2 = b_0[1], theta_3 =
 (0-based coordinates; only the first m = N - 6 of them are unknowns, the listed value of an unknown position in
 the "fixed" table is overwritten by theta). K(theta) = span{ b_i (x) b_{i+1} : i = 0..5 }, W(theta) = its
 annihilator (3 x 9). For a ray a let R(a) be the 3x3 matrix with R(a) c = W (a (x) c), and for a ray b let
-L(b) be the 3x3 matrix with L(b) x = W (x (x) b). The path is extended alternately: first to the right
-(c_1 = null vector of R(b_6)), then to the left (c_{-1} = null vector of L(b_0)), then right again
-(c_2 = null vector of R(c_1)), then left again (c_{-2} = null vector of L(c_{-1})), m extensions in total.
+S(b) be the 3x3 matrix with S(b) x = W (x (x) b). The path is extended alternately: first to the right
+(c_1 = null vector of R(b_6)), then to the left (c_{-1} = null vector of S(b_0)), then right again
+(c_2 = null vector of R(c_1)), then left again (c_{-2} = null vector of S(c_{-1})), m extensions in total.
 The m equations are F_k(theta) = determinant of the k-th of these 3x3 matrices = 0.
 
 | N | fixed b_0..b_6 | theta_0 (root mod 31) |
