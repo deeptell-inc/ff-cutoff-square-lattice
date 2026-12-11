@@ -1,0 +1,10 @@
+width 16: lifted to p^1700 in 5 s
+theta* mod p^6 = [4859703, 7025387, 16767753, 20365121, 15679505, 23515810, 13418454, 14651071]
+theta_1: not determined (degree cap 40)
+theta_2: not determined (degree cap 40)
+theta_3: not determined (degree cap 40)
+theta_4: not determined (degree cap 40)
+theta_5: not determined (degree cap 40)
+theta_6: not determined (degree cap 40)
+theta_7: not determined (degree cap 40)
+theta_8: not determined (degree cap 40)

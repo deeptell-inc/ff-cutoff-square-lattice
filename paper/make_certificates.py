@@ -17,6 +17,7 @@ sys.path.insert(0, str(HERE.parent))
 import qudit_chain_probe as qc      # noqa: E402
 import qutrit_2d_round3 as r3       # noqa: E402
 import qutrit_long_paths as q       # noqa: E402
+import theta_star                   # noqa: E402
 
 XYZ = "xyz"
 BRK = ",\\ \\allowbreak "      # separator of long lists in inline math
@@ -132,6 +133,7 @@ for ex, name in ((r3.EX14, "Fourteen"), (r3.EX16, "Sixteen")):
         macros[f"Cert{name}{wn}"] = pmatrix(ex["Wfix"][f], names)
     macros[f"Cert{name}Theta"], macros[f"Cert{name}Prime"] = tup(ex["theta0"]), str(p)
     macros[f"Cert{name}Jac"] = str(r3.jacobian_det(ex, ex["theta0"]))
+    macros[f"Cert{name}Lift"] = tup(theta_star.lift(ex, 6))        # theta* modulo p^6
     macros[f"Cert{name}Steps"] = "\\ ".join(f"\\mathrm{{{c}}}" for c in ex["pattern"])
     macros[f"Cert{name}On"] = seq([i - pre for i, o in enumerate(on) if o])
     macros[f"Cert{name}Strip"] = seq(dims)
